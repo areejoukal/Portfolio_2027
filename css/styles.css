@@ -3811,7 +3811,8 @@ body.menu-open {
     transform: translateX(-110%)
   }
 
-  .nav.open {
+  /* خصوصية أعلى من html[dir] .nav حتى لا يبقى اللوح خارج الشاشة عند الفتح */
+  html[dir] .nav.open {
     display: flex;
     transform: none;
     visibility: visible;
