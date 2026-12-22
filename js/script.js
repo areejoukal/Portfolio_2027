@@ -74,26 +74,69 @@
   const sections = $$('section[id]');
   const toTop = $('#to-top');
 
-  const closeNav = () => {
-    if (!nav || !burger) return;
+  const navOverlay = $('#nav-overlay');
+  const navClose = $('#nav-close');
+  const isMenuOpen = () => Boolean(nav && nav.classList.contains('open'));
+
+  const closeNav = (returnFocus) => {
+    if (!nav || !burger || !isMenuOpen()) return;
     nav.classList.remove('open');
     burger.classList.remove('open');
     burger.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('menu-open');
+    if (navOverlay) { navOverlay.classList.remove('show'); navOverlay.hidden = true; }
+    if (returnFocus) burger.focus();
+  };
+
+  const openNav = () => {
+    if (!nav || !burger) return;
+    nav.classList.add('open');
+    burger.classList.add('open');
+    burger.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('menu-open');
+    if (navOverlay) { navOverlay.hidden = false; requestAnimationFrame(() => navOverlay.classList.add('show')); }
+    if (navClose) navClose.focus({ preventScroll: true });
   };
 
   if (burger && nav) {
-    burger.addEventListener('click', () => {
-      const open = nav.classList.toggle('open');
-      burger.classList.toggle('open', open);
-      burger.setAttribute('aria-expanded', String(open));
+    burger.addEventListener('click', () => { isMenuOpen() ? closeNav(false) : openNav(); });
+    if (navClose) navClose.addEventListener('click', () => closeNav(true));
+    if (navOverlay) navOverlay.addEventListener('click', () => closeNav(true));
+    $$('a', nav).forEach((l) => l.addEventListener('click', () => closeNav(false)));
+    document.addEventListener('keydown', (e) => {
+      if (!isMenuOpen()) return;
+      if (e.key === 'Escape') { closeNav(true); return; }
+      if (e.key === 'Tab') {
+        const focusables = $$('a[href], button:not([disabled])', nav)
+          .filter((el) => el.offsetParent !== null);
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
     });
-    navLinks.forEach((l) => l.addEventListener('click', closeNav));
-    document.addEventListener('click', (e) => {
-      if (nav.classList.contains('open') && !nav.contains(e.target) && !burger.contains(e.target)) closeNav();
-    });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeNav(); burger.focus(); } });
-    window.matchMedia('(min-width: 1101px)').addEventListener?.('change', closeNav);
+    const desktopMq = window.matchMedia('(min-width: 1101px)');
+    const onDesktop = (e) => { if (e.matches) closeNav(false); };
+    if (desktopMq.addEventListener) desktopMq.addEventListener('change', onDesktop);
+    else if (desktopMq.addListener) desktopMq.addListener(onDesktop);
   }
+
+  /* ---------- أزرار الخدمات: اختيار نوع المشروع في النموذج ---------- */
+  $$('[data-service]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const select = $('#subject');
+      if (!select) return;
+      const value = link.getAttribute('data-service');
+      if (Array.from(select.options).some((o) => o.value === value)) {
+        select.value = value;
+        select.classList.remove('error');
+        select.removeAttribute('aria-invalid');
+        const err = $('[data-error="subject"]');
+        if (err) err.textContent = '';
+      }
+    });
+  });
 
   const updateOnScroll = () => {
     const y = window.scrollY;
