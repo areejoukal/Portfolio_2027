@@ -1,9 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Areej Oukal">
-  <!-- Favicon variant of images/logo.svg: same golden-ratio geometry
-       (A height 80, width 80/phi = 49.44; O radius 50/phi = 30.9),
-       with bolder strokes so the monogram stays readable at 16-32 px. -->
   <rect width="128" height="128" rx="28" fill="#1f4a3c"/>
-  <path d="M27.28 104 L52 24 L76.72 104" fill="none" stroke="#f4f1e8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M38.6 73.44 L65.4 73.44" fill="none" stroke="#f4f1e8" stroke-width="10" stroke-linecap="round"/>
-  <circle cx="88" cy="72" r="30.9" fill="none" stroke="#d99a5b" stroke-width="11"/>
+  <path d="M30 106 L64 24 L98 106" fill="none" stroke="#f4f1e8" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 84 c-10 -12 -28 -8 -28 3 c0 11 18 15 28 3 c10 12 28 8 28 -3 c0 -11 -18 -15 -28 -3" fill="none" stroke="#d99a5b" stroke-width="10" stroke-linecap="round"/>
 </svg>
