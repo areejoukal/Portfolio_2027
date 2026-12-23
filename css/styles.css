@@ -4314,3 +4314,19 @@ html[dir="ltr"] .scroll-progress::after {
     min-height: 0
   }
 }
+
+/* ---------- Mobile menu — overflow clip fix ---------- */
+@media (max-width: 1100px) {
+  .nav {
+    justify-content: flex-start
+  }
+
+  .nav__foot {
+    margin-top: 24px
+  }
+
+  .nav__link {
+    min-height: 50px;
+    padding-block: 11px
+  }
+}
