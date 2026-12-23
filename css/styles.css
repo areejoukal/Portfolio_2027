@@ -4136,3 +4136,40 @@ body.menu-open {
 .eyebrow {
   letter-spacing: .02em
 }
+
+/* ---------- Footer mobile: services beside contact ---------- */
+@media (max-width: 768px) {
+  .footer__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 28px 20px
+  }
+
+  .footer__col--brand {
+    grid-column: 1 / -1;
+    order: 1
+  }
+
+  .footer__col:nth-child(3) {
+    order: 2
+  }
+
+  .footer__col:nth-child(4) {
+    order: 3
+  }
+
+  .footer__col:nth-child(2) {
+    grid-column: 1 / -1;
+    order: 4
+  }
+
+  .footer__col:nth-child(2) .footer__links {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 14px
+  }
+
+  .footer__contact a,
+  .footer__contact span {
+    overflow-wrap: anywhere
+  }
+}
