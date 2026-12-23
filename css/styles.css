@@ -4290,3 +4290,27 @@ html[dir="ltr"] .scroll-progress {
 html[dir="ltr"] .scroll-progress::after {
   transform: translate(-50%, -50%)
 }
+
+/* ---------- Mobile menu — full-height responsive fix ---------- */
+@media (max-width: 1100px) {
+  .nav {
+    top: 0;
+    bottom: auto;
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100dvh;
+    padding-top: max(22px, env(safe-area-inset-top));
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch
+  }
+
+  .nav__head,
+  .nav__list,
+  .nav__foot {
+    flex-shrink: 0
+  }
+
+  .nav__list {
+    min-height: 0
+  }
+}
