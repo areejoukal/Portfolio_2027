@@ -4115,9 +4115,9 @@ body.menu-open {
   }
 
   .nav__brand .brand__logo {
-    width: 48px;
-    height: 48px;
-    border-radius: 14px
+    width: 36px;
+    height: 36px;
+    border-radius: 10px
   }
 
   .nav .brand__text strong {
