@@ -138,12 +138,33 @@
     });
   });
 
+  let progressTarget = 0;
+  let progressValue = 0;
+  let progressAnimating = false;
+  const animateProgress = () => {
+    progressValue += (progressTarget - progressValue) * 0.12;
+    if (Math.abs(progressTarget - progressValue) < 0.0005) progressValue = progressTarget;
+    root.style.setProperty('--p', progressValue.toFixed(4));
+    if (progressValue !== progressTarget) {
+      requestAnimationFrame(animateProgress);
+    } else {
+      progressAnimating = false;
+    }
+  };
+
   const updateOnScroll = () => {
     const y = window.scrollY;
     if (topbar) topbar.classList.toggle('scrolled', y > 20);
     if (toTop) toTop.classList.toggle('show', y > 500);
     const max = document.documentElement.scrollHeight - window.innerHeight;
-    root.style.setProperty('--p', max > 0 ? Math.min(y / max, 1).toFixed(4) : 0);
+    progressTarget = max > 0 ? Math.min(y / max, 1) : 0;
+    if (reduceMotion) {
+      progressValue = progressTarget;
+      root.style.setProperty('--p', progressValue.toFixed(4));
+    } else if (!progressAnimating) {
+      progressAnimating = true;
+      requestAnimationFrame(animateProgress);
+    }
 
     let current = sections.length ? sections[0].id : '';
     const probe = y + 140;

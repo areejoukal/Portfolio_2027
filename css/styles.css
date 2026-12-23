@@ -4259,3 +4259,34 @@ body.menu-open {
     animation: none
   }
 }
+
+/* ---------- Scroll progress — professional finish ---------- */
+.scroll-progress {
+  height: 3px;
+  background: var(--terracotta);
+  border-radius: 0 999px 999px 0;
+  box-shadow: 0 1px 8px rgba(184, 115, 51, .45);
+  will-change: transform
+}
+
+html[dir="ltr"] .scroll-progress {
+  border-radius: 999px 0 0 999px
+}
+
+.scroll-progress::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 0;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--terracotta);
+  border: 2px solid var(--cream);
+  transform: translate(50%, -50%);
+  box-shadow: 0 1px 6px rgba(184, 115, 51, .55)
+}
+
+html[dir="ltr"] .scroll-progress::after {
+  transform: translate(-50%, -50%)
+}
