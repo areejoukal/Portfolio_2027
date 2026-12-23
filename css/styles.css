@@ -4123,3 +4123,16 @@ body.menu-open {
     padding-block: 11px
   }
 }
+
+/* ---------- Programming typeface accents ---------- */
+.eyebrow,
+.tech-tag,
+.project__tech li,
+.process__step-num,
+.nav__link::before {
+  font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', ui-monospace, monospace
+}
+
+.eyebrow {
+  letter-spacing: .02em
+}
