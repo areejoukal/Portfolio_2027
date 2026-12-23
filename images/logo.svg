@@ -5,10 +5,10 @@
     A crossbar sits at the golden division of its height: y = 24 + 80 / phi = 73.44.
     Letter O: radius 50 / phi = 30.9, centre (88, 72), overlapping the A's right leg.
     Stroke widths 9 (A) and 8 (O) keep the mark legible at 38-44 px.
-    Flat warm palette only: terracotta ground, cream A, muted gold O. No gradients.
+    Flat warm palette only: forest-green ground, ivory A, copper O. No gradients.
   -->
-  <rect width="128" height="128" rx="28" fill="#a8451e"/>
-  <path d="M27.28 104 L52 24 L76.72 104" fill="none" stroke="#faf7f2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M38.6 73.44 L65.4 73.44" fill="none" stroke="#faf7f2" stroke-width="8" stroke-linecap="round"/>
-  <circle cx="88" cy="72" r="30.9" fill="none" stroke="#d4a05e" stroke-width="8"/>
+  <rect width="128" height="128" rx="28" fill="#1f4a3c"/>
+  <path d="M27.28 104 L52 24 L76.72 104" fill="none" stroke="#f4f1e8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38.6 73.44 L65.4 73.44" fill="none" stroke="#f4f1e8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="88" cy="72" r="30.9" fill="none" stroke="#d99a5b" stroke-width="8"/>
 </svg>

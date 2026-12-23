@@ -32,7 +32,7 @@
     }
     root.setAttribute('data-theme', theme);
     const meta = $('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#1a1714' : '#c2582c');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#12211b' : '#1f4a3c');
     if (themeToggle) {
       const dark = theme === 'dark';
       themeToggle.setAttribute('aria-pressed', String(dark));
