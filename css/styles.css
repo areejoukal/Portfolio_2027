@@ -1068,18 +1068,6 @@ html[dir="rtl"] .portrait-card__edu-label {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='2' cy='2' r='1.4' fill='%23ffffff' fill-opacity='.14'/%3E%3C/svg%3E");
   background-size: 24px 24px
 }
-
-.project__num {
-  position: absolute;
-  top: 18px;
-  left: 20px;
-  font-family: var(--font-head);
-  font-size: 13px;
-  font-weight: 700;
-  color: rgba(255, 255, 255, .85);
-  z-index: 1
-}
-
 .project__body {
   padding: clamp(18px, 2.5vw, 26px) clamp(16px, 2.2vw, 24px);
   flex: 1;
@@ -2240,14 +2228,6 @@ html.no-anim .stagger>* {
   pointer-events: none;
   z-index: 1;
 }
-
-.project__thumb--preview .project__num {
-  position: absolute;
-  top: 12px;
-  inset-inline-start: 12px;
-  z-index: 2;
-}
-
 .project__body,
 .project__thumb {
   position: relative;
@@ -4311,8 +4291,7 @@ body.menu-open {
 .highlight__num,
 .why-card__num,
 .process__step-num,
-.service__num,
-.project__num {
+.service__num {
   color: var(--accent);
   font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', ui-monospace, monospace
 }
@@ -4936,7 +4915,7 @@ html[dir="ltr"] .hero__promises li::before { left: 0; right: auto; }
 .platform-card__icon svg, .service__icon svg { width: 24px; height: 24px; }
 .highlight h3, .skill-card h3, .why-card h3 { font-size: 19px; line-height: 1.5; margin-bottom: var(--space-2); }
 .highlight p, .skill-card p, .why-card p, .platform-card p { font-size: 15px; line-height: 1.85; }
-.highlight__num, .why-card__num, .process__step-num, .service__num, .project__num, .info-card__num {
+.highlight__num, .why-card__num, .process__step-num, .service__num, .info-card__num {
   font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
   font-size: 12px;
   font-weight: 600;
@@ -4978,20 +4957,7 @@ html[dir="ltr"] .hero__promises li::before { left: 0; right: auto; }
 .project__thumb--preview { height: auto; aspect-ratio: 4 / 3; border-radius: 0; }
 .project__preview-img { aspect-ratio: auto; transition: transform .7s var(--ease-out); }
 .project:hover .project__preview-img, .project:focus-within .project__preview-img { transform: scale(1.035); }
-.project__preview-overlay { height: 28%; background: rgba(35,40,27,.16); }
-.project__thumb--preview .project__num {
-  top: 16px;
-  inset-inline-start: 16px;
-  min-height: 28px;
-  display: inline-flex;
-  align-items: center;
-  padding: 4px 10px;
-  border: 1px solid rgba(247,248,245,.42);
-  border-radius: 999px;
-  background: rgba(35,40,27,.72);
-  color: #f5f5f4;
-}
-.project__body { padding: var(--space-5); }
+.project__preview-overlay { height: 28%; background: rgba(35,40,27,.16); }.project__body { padding: var(--space-5); }
 .project__meta { flex-wrap: nowrap; align-items: flex-start; gap: var(--space-3); margin-bottom: var(--space-4); }
 .project__cat {
   min-height: 30px;
@@ -5424,9 +5390,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 
 /* Project categories + typographic portfolio card (preview, unpublished) */
 .filters{flex-wrap:wrap;justify-content:center}
-.project__thumb--type{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;background:#121214;color:#fff;text-align:center;padding:1.5rem;position:relative;text-decoration:none}
-.project__thumb--type .project__num{position:absolute;top:1rem;inset-inline-start:1rem;color:#ec93aa;font-family:'IBM Plex Mono',monospace;font-weight:700}
-.project__type-name{font-size:clamp(2rem,4vw,2.8rem);font-weight:800;line-height:1.15;color:#fff}
+.project__thumb--type{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;background:#121214;color:#fff;text-align:center;padding:1.5rem;position:relative;text-decoration:none}.project__type-name{font-size:clamp(2rem,4vw,2.8rem);font-weight:800;line-height:1.15;color:#fff}
 .project__type-role{font-family:'IBM Plex Mono',monospace;letter-spacing:.18em;font-size:.78rem;color:#ec93aa}
 .project__type-url{font-family:'IBM Plex Mono',monospace;font-size:.9rem;color:#f5f5f4;border:1px solid rgba(236,147,170,.55);border-radius:999px;padding:.35rem .9rem}
 @media (max-width:640px){.filters{border-radius:24px}.filter{flex:1 1 30%}}
