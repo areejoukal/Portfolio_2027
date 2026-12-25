@@ -5515,3 +5515,13 @@ section[id], footer[id] { scroll-margin-top: 0; }
 .project__action--case:hover{background:#551730;color:#fff}
 [data-theme="dark"] .project__action--case{background:#ec93aa;color:#121214;border-color:#ec93aa}
 [data-theme="dark"] .project__action--case:hover{background:#f5f5f4;color:#121214}
+
+
+/* ---------- Flat color + final wave unification v39 (2026-12-25) ----------
+   No gradient functions or blurred glow shapes. The footer wave now
+   sits inside main directly after contact, so it receives exactly the
+   same section spacing rule as every other wave. */
+.hero__glow,
+.footer__decor { display: none !important; }
+.curve--to-footer { background: var(--sand); color: var(--footer-bg); }
+main > .curve--to-footer { margin-top: -1px; margin-bottom: -1px; }
