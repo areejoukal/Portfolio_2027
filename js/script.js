@@ -32,7 +32,7 @@
     }
     root.setAttribute('data-theme', theme);
     const meta = $('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#12211b' : '#1f4a3c');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#171b12' : '#ffffff');
     if (themeToggle) {
       const dark = theme === 'dark';
       themeToggle.setAttribute('aria-pressed', String(dark));
@@ -73,6 +73,7 @@
   const navLinks = $$('.nav__link');
   const sections = $$('section[id]');
   const toTop = $('#to-top');
+  const whatsappFloat = $('.whatsapp-float');
 
   const navOverlay = $('#nav-overlay');
   const navClose = $('#nav-close');
@@ -142,6 +143,7 @@
     const y = window.scrollY;
     if (topbar) topbar.classList.toggle('scrolled', y > 20);
     if (toTop) toTop.classList.toggle('show', y > 500);
+    if (whatsappFloat) whatsappFloat.classList.toggle('show', y > 560);
 
     let current = sections.length ? sections[0].id : '';
     const probe = y + 140;
@@ -149,7 +151,7 @@
     navLinks.forEach((l) => {
       const on = l.getAttribute('href') === `#${current}`;
       l.classList.toggle('active', on);
-      if (on) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current');
+      if (on) l.setAttribute('aria-current', 'location'); else l.removeAttribute('aria-current');
     });
   };
   let ticking = false;
@@ -305,6 +307,13 @@
       }
     });
   }
+
+  /* ---------- FAQ: عنصر واحد مفتوح في كل مرة ---------- */
+  const faqItems = $$('.faq-item');
+  faqItems.forEach((item) => item.addEventListener('toggle', () => {
+    if (!item.open) return;
+    faqItems.forEach((other) => { if (other !== item) other.open = false; });
+  }));
 
   /* ---------- ظهور العناصر عند التمرير ---------- */
   const revealEls = $$('.reveal, .stagger');

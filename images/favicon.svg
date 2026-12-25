@@ -1,5 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Areej Oukal">
-  <rect width="128" height="128" rx="28" fill="#1f4a3c"/>
-  <path d="M30 106 L64 24 L98 106" fill="none" stroke="#f4f1e8" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M64 84 c-10 -12 -28 -8 -28 3 c0 11 18 15 28 3 c10 12 28 8 28 -3 c0 -11 -18 -15 -28 -3" fill="none" stroke="#d99a5b" stroke-width="10" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="أريج عوكل">
+  <rect width="128" height="128" rx="24" fill="#2E3324"/>
+  <text x="64" y="92" text-anchor="middle" font-family="sans-serif" font-size="84" font-weight="700" fill="#D9A441">أ</text>
 </svg>
