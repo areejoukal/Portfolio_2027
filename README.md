@@ -2,7 +2,7 @@
 
 الموقع الشخصي لأريج عوكل — مطوّرة Full Stack
 
-**Live site:** https://areejoukal.github.io/Portfolio_2027/
+**Live site:** https://areej.is-a.dev/
 
 Personal portfolio and client website of **Areej Oukal**, a Full Stack
 developer who builds complete web applications — from the interface to the
@@ -15,11 +15,17 @@ database — with Laravel and React.
 - **Light and dark themes**, remembered across visits
 - **Fully responsive** design for mobile, tablet, and desktop,
   including a slide-in mobile menu
-- **SEO-ready**: meta tags, Open Graph / Twitter cards, JSON-LD structured
-  data (Person, WebSite, ProfessionalService), `robots.txt`, `sitemap.xml`
-- **Sections**: hero, about, skills (frontend / backend / database / tools
-  plus soft skills), selected projects with filtering, services, freelance
-  platforms (Mostaql / Khamsat), work process, FAQ, and contact
+- **SEO/GEO-ready**: meta tags, Open Graph / Twitter cards, JSON-LD structured
+  data (Person, WebSite, ProfessionalService, FAQPage), `robots.txt`,
+  `sitemap.xml`, and `llms.txt` for AI discovery systems
+- **Burgundy identity** (#6E1F3A on white/neutral gray, dark #121214),
+  flat colors with no gradients, wavy section dividers, name-and-title
+  header with no logo
+- **Sections**: hero with audience paths (client / recruiter / developer),
+  about, skills (frontend / backend / database / tools plus soft skills),
+  selected projects as mini case studies filtered by All / Full Stack /
+  Frontend / Backend / Landing Page, services, freelance platforms
+  (Mostaql / Khamsat), work process, FAQ, and contact
 - **Contact form** with project-type, budget, and timeline fields,
   plus direct email and WhatsApp links
 - **Downloadable CV** (PDF)
@@ -31,10 +37,10 @@ database — with Laravel and React.
 Plain, dependency-free front-end — no build step:
 
 - HTML5
-- CSS3 (custom properties, flat colors, curved section dividers)
+- CSS3 (custom properties, flat burgundy palette, wavy section dividers)
 - Vanilla JavaScript (theme/language switching, i18n dictionary,
   project filtering, scroll animations, form handling)
-- Google Fonts: Tajawal + IBM Plex Sans Arabic
+- Google Fonts: Tajawal + IBM Plex Sans Arabic + IBM Plex Mono
 
 ## Project Structure
 
@@ -47,13 +53,15 @@ Portfolio_2027/
 │   ├── LTR.js                  # Arabic/English translation dictionary
 │   └── script.js               # Interactions: theme, language, menu, filters, form
 ├── images/
-│   ├── favicon.svg             # Favicon
+│   ├── favicon.svg             # Burgundy favicon
 │   ├── profile1.webp           # Portrait photo
-│   └── صورة عرض *.webp         # Project cover images (لُقمة / NEXT / محور)
+│   └── work-*.webp             # Project covers (Loqma / NEXT / Mihwar)
 ├── files/
 │   └── Areej-Oukal-CV.pdf      # Downloadable CV
+├── CNAME                       # Custom domain: areej.is-a.dev
 ├── robots.txt
 ├── sitemap.xml
+├── llms.txt                    # AI discovery summary
 └── google0da21a8d94236371.html # Google Search Console verification
 ```
 
@@ -69,13 +77,9 @@ python3 -m http.server 8000
 
 ## Deployment
 
-Deployed with **GitHub Pages** from the `main` branch of this repository:
-https://areejoukal.github.io/Portfolio_2027/
-
-The custom domain `areej.is-a.dev` intentionally stays on the older
-repository for now, so this repo deliberately has **no `CNAME` file**.
-Canonical/OG URLs already point to `https://areej.is-a.dev/` so the domain
-can be moved here later without content changes.
+Deployed with **GitHub Pages** from the `main` branch of this repository,
+served on the custom domain **https://areej.is-a.dev/** (see `CNAME`).
+Canonical/OG URLs point to the same domain.
 
 ## Contact
 
