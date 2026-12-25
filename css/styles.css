@@ -5356,3 +5356,44 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
   .highlight:hover,.skill-card:hover,.why-card:hover,.platform-card:hover,
   .info-card:hover,.project-card:hover,.service-card:hover{transform:none}}
 .nav__link::before,.nav__foot-title,.nav .brand__text small{color:#ec93aa}
+
+
+/* ---------- Burgundy contrast + wave audit fix v23 (2026-12-25) ----------
+   Rule: white on burgundy, light pink on near-black, burgundy/ink on light.
+   No dark text on burgundy or near-black in any state. */
+.project__action--demo,.project__action--demo:hover,
+.filter.active,[data-theme="dark"] .filter.active,
+[data-theme="dark"] .nav__link.active,
+.faq-item[open] summary::after,
+.section-cta .btn--outline:hover,
+.nav__foot-links a:hover,.nav__foot-links a:last-child,
+.to-top:hover,[data-theme="dark"] .to-top:hover{color:#fff}
+.project__action--demo:hover{background:#93294b;border-color:#93294b}
+[data-theme="dark"] .project__action--demo{background:#93294b;border-color:#93294b}
+[data-theme="dark"] .project__action--demo:hover{background:#a93258;border-color:#a93258}
+[data-theme="dark"] .filter.active{background:#93294b;border-color:#93294b}
+[data-theme="dark"] .nav__link.active{background:#93294b}
+.faq-item[open] summary::after{background:#6e1f3a;border-color:#6e1f3a}
+[data-theme="dark"] .faq-item[open] summary::after{background:#93294b;border-color:#93294b}
+.section-cta .btn--outline:hover{background:#93294b;border-color:#93294b}
+.service:nth-child(odd) .service__cta{color:#ec93aa}
+.service:nth-child(odd) .service__cta:hover{color:#fff}
+.service:nth-child(odd) .service__icon{background:#93294b;color:#fff;border-color:#93294b}
+.to-top{color:#ec93aa}
+.to-top:hover{background:#93294b}
+.footer__brand:hover{color:#fff}
+.footer__brand small,.footer__trust li::before{color:#ec93aa}
+.whatsapp-float{background:#0d7038;color:#fff}
+.whatsapp-float:hover{color:#fff;background:#0a5c2e}
+::selection{background:#6e1f3a;color:#fff}
+[data-theme="dark"] .btn--cv:hover{background:#93294b;border-color:#93294b;color:#fff}
+.btn--cv:hover{color:#fff}
+/* Waves: stroke only the top curve (never the straight bottom/side edges),
+   flush joins with no gaps, fixed height, visible in dark mode. */
+.curve{height:clamp(44px,6vw,72px);margin-top:-1px;margin-bottom:-1px}
+.curve svg{display:block;width:100%;height:100%}
+.curve path{stroke:none}
+.curve .curve__line{stroke:#6e1f3a;stroke-width:2.5;vector-effect:non-scaling-stroke}
+[data-theme="dark"] .curve .curve__line{stroke:#a93258}
+[data-theme="dark"]{--sand:#1b1b1f}
+.footer a.footer__brand:hover,.footer a.footer__brand:hover strong{color:#fff}
