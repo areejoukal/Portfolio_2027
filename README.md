@@ -5,7 +5,7 @@
 **Live site:** https://areej.is-a.dev/
 
 Personal portfolio and client website of **Areej Oukal**, a Full Stack
-developer who builds complete web applications — from the interface to the
+developer with two years of experience who builds complete web applications — from the interface to the
 database — with Laravel and React.
 
 ## Features

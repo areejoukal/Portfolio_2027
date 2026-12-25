@@ -37,7 +37,7 @@
       'theme.toggle': 'التبديل بين الوضع الفاتح والداكن',
       'theme.toggleTitle': 'التبديل بين الوضع الفاتح والداكن',
       'hero.title': 'أحول فكرتك لموقع أو تطبيق يشتغل صح، <em>ويقرب عميلك منك</em>',
-      'hero.lead': 'أنا أريج عوكل، مطورة Full Stack من فلسطين، خبرتي أكثر من 3 سنوات. إذا عندك مشروع ويب، ببنيه كاملا بـ Laravel وReact: واجهة واضحة، نظام خلفي، وقاعدة بيانات، بدون ما تلف بين أكثر من مطور.',
+      'hero.lead': 'أنا أريج عوكل، مطورة Full Stack من فلسطين، خبرتي سنتين. إذا عندك مشروع ويب، ببنيه كاملا بـ Laravel وReact: واجهة واضحة، نظام خلفي، وقاعدة بيانات، بدون ما تلف بين أكثر من مطور.',
       'case.label.problem': 'المشكلة',
       'case.label.decision': 'قراري',
       'case.label.value': 'القيمة',
@@ -63,7 +63,7 @@
       'hero.edu.gpaLabel': 'المعدل التراكمي',
       'about.eyebrow': '01 — نبذة عني',
       'about.title': 'مشروعك عند شخص واحد، <em>فما تضيع الفكرة بين أكثر من مطور</em>',
-      'about.lead': 'أنا <strong>أريج عوكل</strong>، مطورة <strong lang="en">Full Stack</strong> فلسطينية، خريجة تكنولوجيا المعلومات من الجامعة الإسلامية بغزة، وخبرتي العملية أكثر من 3 سنوات. لما تشتغل معي، ما بتحتاج تشرح فكرتك ثلاث مرات لثلاثة أشخاص: أنا ببني الواجهة والنظام الخلفي وقاعدة البيانات، وبضل معك لحد الإطلاق.',
+      'about.lead': 'أنا <strong>أريج عوكل</strong>، مطورة <strong lang="en">Full Stack</strong> فلسطينية، خريجة تكنولوجيا المعلومات من الجامعة الإسلامية بغزة، وخبرتي العملية سنتين. لما تشتغل معي، ما بتحتاج تشرح فكرتك ثلاث مرات لثلاثة أشخاص: أنا ببني الواجهة والنظام الخلفي وقاعدة البيانات، وبضل معك لحد الإطلاق.',
       'about.p2': 'بشتغل بـ <span lang="en">React</span> للواجهة اللي بيشوفها عميلك، وبـ <span lang="en">Laravel</span> و<span lang="en">MySQL</span> للي بيشتغل وراها. النتيجة اللي بتوصلك: موقع أو تطبيق واضح لزائرك، وبيانات مرتبة إلك، وشخص واحد مسؤول إذا احتجت تعديلا.',
       'about.h1.title': 'واجهات أمامية بـ React',
       'about.h1.desc': 'واجهة يفهمها زائرك بسرعة، بالعربي والإنجليزي، على الجوال والحاسوب.',
@@ -247,7 +247,7 @@
       'case.portfolio.decision': 'صفحة واحدة واضحة: مين أنا، شو بشتغل، أعمالي، وطريقة التواصل.',
       'case.portfolio.value': 'الزائر بيفهم شو بشتغل وبيوصل لزر التواصل بدون ما يدور.',
       'meta.title': 'أريج عوكل | مطورة Full Stack — تطبيقات ويب بـ Laravel وReact',
-      'meta.description': 'عندك فكرة موقع أو تطبيق؟ أنا أريج عوكل، مطورة Full Stack بخبرة أكثر من 3 سنوات. أبني مشروعك بـ Laravel وReact من الواجهة لقاعدة البيانات. شوف شغلا حقيقيا واحكيلي فكرتك.'
+      'meta.description': 'عندك فكرة موقع أو تطبيق؟ أنا أريج عوكل، مطورة Full Stack بخبرة سنتين. أبني مشروعك بـ Laravel وReact من الواجهة لقاعدة البيانات. شوف شغلا حقيقيا واحكيلي فكرتك.'
     },
 
     en: {
@@ -279,7 +279,7 @@
       'theme.toggle': 'Toggle light and dark mode',
       'theme.toggleTitle': 'Toggle light and dark mode',
       'hero.title': 'I turn your idea into a website or app that works, <em>and brings clients closer</em>',
-      'hero.lead': 'I\'m Areej Oukal, a Full Stack Developer from Palestine with 3+ years of experience. Have a web project? I build it end to end with Laravel and React: a clear interface, a real backend, and a database, without you chasing different developers.',
+      'hero.lead': 'I\'m Areej Oukal, a Full Stack Developer from Palestine with two years of experience. Have a web project? I build it end to end with Laravel and React: a clear interface, a real backend, and a database, without you chasing different developers.',
       'case.label.problem': 'Problem',
       'case.label.decision': 'My decision',
       'case.label.value': 'Value',
@@ -305,7 +305,7 @@
       'hero.edu.gpaLabel': 'GPA',
       'about.eyebrow': '01 — About Me',
       'about.title': 'One person owns your whole project, <em>so your idea does not get lost between developers</em>',
-      'about.lead': 'I\'m <strong>Areej Oukal</strong>, a Palestinian <strong>Full Stack Developer</strong>. I\'m an Information Technology graduate of the Islamic University of Gaza with 3+ years of hands-on experience. Work with me and you do not explain your idea three times to three people: I build the interface, backend, and database, and stay with you until launch.',
+      'about.lead': 'I\'m <strong>Areej Oukal</strong>, a Palestinian <strong>Full Stack Developer</strong>. I\'m an Information Technology graduate of the Islamic University of Gaza with two years of hands-on experience. Work with me and you do not explain your idea three times to three people: I build the interface, backend, and database, and stay with you until launch.',
       'about.p2': 'I use <span>React</span> for what your client sees, and <span>Laravel</span> and <span>MySQL</span> for what runs behind it. What you get: a site or app that is clear to your visitor, data that stays organized for you, and one person responsible when you need a change.',
       'about.h1.title': 'Frontend development with React',
       'about.h1.desc': 'An interface your visitor understands fast, in Arabic and English, on phone and desktop.',
@@ -489,7 +489,7 @@
       'case.portfolio.decision': 'One clear page: who I am, what I do, my work, and how to contact me.',
       'case.portfolio.value': 'Visitors understand what I do and reach the contact button without hunting.',
       'meta.title': 'Areej Oukal | Full Stack Developer — Web Apps with Laravel & React',
-      'meta.description': 'Have a website or app idea? I\'m Areej Oukal, a Full Stack Developer with 3+ years of experience. I build your project with Laravel and React, from interface to database. See my work and tell me your idea.'
+      'meta.description': 'Have a website or app idea? I\'m Areej Oukal, a Full Stack Developer with two years of experience. I build your project with Laravel and React, from interface to database. See my work and tell me your idea.'
     }
   };
 

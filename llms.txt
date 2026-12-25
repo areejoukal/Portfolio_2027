@@ -1,6 +1,6 @@
 # Areej Oukal — Full Stack Developer
 
-> Have a website or app idea? Areej Oukal (أريج عوكل) is a Palestinian Full Stack Developer with 3+ years of experience. She builds the whole project herself with Laravel, React, and MySQL — interface, backend, and database — so clients deal with one person from first message to launch. Written quote first, prototype before paying in full, personal reply within 2 hours.
+> Have a website or app idea? Areej Oukal (أريج عوكل) is a Palestinian Full Stack Developer with two years of experience. She builds the whole project herself with Laravel, React, and MySQL — interface, backend, and database — so clients deal with one person from first message to launch. Written quote first, prototype before paying in full, personal reply within 2 hours.
 
 ## Services
 - Web app and website development (Full Stack): an interface that convinces visitors, a system that runs the work, data that grows with the project
