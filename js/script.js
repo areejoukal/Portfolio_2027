@@ -71,7 +71,12 @@
   const burger = $('#burger');
   const nav = $('.nav');
   const navLinks = $$('.nav__link');
-  const sections = $$('section[id]');
+  /* Scroll-spy tracks only sections that actually have a nav link.
+     Sections without one (why / process / faq) keep the previous
+     nav item active instead of clearing the indicator entirely. */
+  const navSections = navLinks
+    .map((l) => document.querySelector(l.getAttribute('href')))
+    .filter(Boolean);
   const toTop = $('#to-top');
   const whatsappFloat = $('.whatsapp-float');
 
@@ -140,20 +145,66 @@
     });
   });
 
+  const setActiveNav = (id) => {
+    navLinks.forEach((l) => {
+      const on = l.getAttribute('href') === `#${id}`;
+      l.classList.toggle('active', on);
+      if (on) l.setAttribute('aria-current', 'location'); else l.removeAttribute('aria-current');
+    });
+  };
+
+  /* While a clicked nav link is smooth-scrolling, keep its indicator
+     locked on the clicked section; passing sections must not steal it,
+     and the landing position must not hand it back to the previous one. */
+  let pendingNavId = null;
+  let pendingNavTimer = null;
+  const clearPendingNav = () => {
+    pendingNavId = null;
+    if (pendingNavTimer) { clearTimeout(pendingNavTimer); pendingNavTimer = null; }
+  };
+  const lockNavTo = (id) => {
+    clearPendingNav();
+    pendingNavId = id;
+    setActiveNav(id);
+    pendingNavTimer = setTimeout(() => { clearPendingNav(); updateOnScroll(); }, 2500);
+  };
+  /* A manual scroll gesture cancels the lock immediately. */
+  ['wheel', 'touchmove'].forEach((evt) => window.addEventListener(evt, () => {
+    if (pendingNavId) { clearPendingNav(); updateOnScroll(); }
+  }, { passive: true }));
+
   const updateOnScroll = () => {
     const y = window.scrollY;
     if (topbar) topbar.classList.toggle('scrolled', y > 20);
     if (toTop) toTop.classList.toggle('show', y > 500);
     if (whatsappFloat) whatsappFloat.classList.toggle('show', y > 560);
+    if (!navSections.length) return;
 
-    let current = sections.length ? sections[0].id : '';
-    const probe = y + 140;
-    sections.forEach((s) => { if (s.offsetTop <= probe) current = s.id; });
-    navLinks.forEach((l) => {
-      const on = l.getAttribute('href') === `#${current}`;
-      l.classList.toggle('active', on);
-      if (on) l.setAttribute('aria-current', 'location'); else l.removeAttribute('aria-current');
+    if (pendingNavId) {
+      const target = document.getElementById(pendingNavId);
+      const landing = parseFloat(getComputedStyle(root).scrollPaddingTop) || 88;
+      const arrived = !target
+        || (pendingNavId === navSections[0].id && y <= 2)
+        || Math.abs(target.getBoundingClientRect().top - landing) <= 4
+        || y + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      if (!arrived) { setActiveNav(pendingNavId); return; }
+      clearPendingNav();
+    }
+
+    /* Probe just below the fixed topbar: a section becomes active once
+       its top (after its wave divider) reaches under the bar, which is
+       also where a clicked link lands it. */
+    const probe = y + (topbar ? topbar.offsetHeight : 72) + 32;
+    let current = navSections[0].id;
+    navSections.forEach((s) => {
+      if (s.getBoundingClientRect().top + y <= probe) current = s.id;
     });
+    /* At the very bottom the last nav section owns the indicator even
+       if its top can no longer reach the probe line. */
+    if (y + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+      current = navSections[navSections.length - 1].id;
+    }
+    setActiveNav(current);
   };
   let ticking = false;
   window.addEventListener('scroll', () => {
@@ -173,6 +224,8 @@
       const target = document.querySelector(id);
       if (!target) return;
       e.preventDefault();
+      if (navSections.some((s) => `#${s.id}` === id)) lockNavTo(target.id);
+      else clearPendingNav();
       target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
       if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
       target.focus({ preventScroll: true });

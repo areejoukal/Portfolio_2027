@@ -5496,3 +5496,14 @@ html[dir="rtl"] .project__case dt {
 .process__step::before {
   display: none;
 }
+
+/* ---------- Active nav offset fix v37 (2026-12-25) ----------
+   One landing offset only. scroll-padding on html and scroll-margin
+   on sections used to add together (about 168px mobile / 184px
+   desktop), landing each clicked section below the scroll-spy probe
+   line so the previous section stayed active. */
+html { scroll-padding-top: 88px; }
+section[id], footer[id] { scroll-margin-top: 0; }
+@media (max-width: 640px) {
+  html { scroll-padding-top: 80px; }
+}
