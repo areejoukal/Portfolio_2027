@@ -112,6 +112,7 @@
       'project.visitPlatform': 'زيارة المنصة الحية',
       'project.visitApp': 'تجربة التطبيق',
       'project.code': 'عرض الكود',
+      'project.caseStudy': 'اقرا دراسة الحالة',
       'project.githubAria': 'عرض كود المشروع على GitHub (يفتح في نافذة جديدة)',
       'project.codeMenuAria': 'اختر كود الواجهة الأمامية أو النظام الخلفي لعرضه على GitHub (يفتح في نافذة جديدة)',
       'project.frontend': 'كود الواجهة الأمامية',
@@ -354,6 +355,7 @@
       'project.visitPlatform': 'Visit live platform',
       'project.visitApp': 'Try the app',
       'project.code': 'View code',
+      'project.caseStudy': 'Read the case study',
       'project.githubAria': 'View project code on GitHub (opens in a new tab)',
       'project.codeMenuAria': 'Choose frontend or backend code to view on GitHub (opens in a new tab)',
       'project.frontend': 'Frontend code',
@@ -508,6 +510,10 @@
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');
       el.textContent = get(lang, key);
+    });
+
+    document.querySelectorAll('[data-case-href-ar]').forEach((el) => {
+      el.setAttribute('href', el.getAttribute(lang === 'ar' ? 'data-case-href-ar' : 'data-case-href-en'));
     });
 
     document.querySelectorAll('[data-i18n-html]').forEach((el) => {

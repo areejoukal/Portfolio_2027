@@ -9,10 +9,10 @@
 - MySQL database design: organized data, so later changes stay simple
 
 ## Selected work
-- Loqma: Arabic restaurant website where visitors find a dish fast and build their order — https://loqma-optimized-lqxe.vercel.app/
-- NEXT: fully RTL Arabic adaptive-assessment platform (PWA), fewer questions and a clear result — https://next-app-iota-jade.vercel.app/
-- Mihwar: Full Stack task-management app with dashboard (Laravel, React, MySQL) — https://taskmanager200.netlify.app/#/dashboard
-- Personal website: https://areej.is-a.dev/
+- Loqma: Arabic restaurant website where visitors find a dish fast and build their order — https://loqma-optimized-lqxe.vercel.app/ — Case study: https://areej.is-a.dev/case-studies/en/loqma.html
+- NEXT: fully RTL Arabic adaptive-assessment platform (PWA), fewer questions and a clear result — https://next-app-iota-jade.vercel.app/ — Case study: https://areej.is-a.dev/case-studies/en/next.html
+- Mihwar: Full Stack task-management app with dashboard (React, Laravel, REST API); live version is a browser-data demo and backend code is separate — https://taskmanager200.netlify.app/#/dashboard — Case study: https://areej.is-a.dev/case-studies/en/mihwar.html
+- Personal website: https://areej.is-a.dev/ — Case study: https://areej.is-a.dev/case-studies/en/personal-website.html
 
 ## Contact
 - Website: https://areej.is-a.dev/
