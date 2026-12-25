@@ -91,6 +91,7 @@
 
   const openNav = () => {
     if (!nav || !burger) return;
+    nav.scrollTop = 0;
     nav.classList.add('open');
     burger.classList.add('open');
     burger.setAttribute('aria-expanded', 'true');
