@@ -14,6 +14,10 @@
   <meta name="theme-color" content="#121214" />
   <meta name="color-scheme" content="light dark" />
   <link rel="canonical" href="https://areej.is-a.dev/" />
+  <link rel="alternate" hreflang="ar" href="https://areej.is-a.dev/" />
+  <link rel="alternate" hreflang="en" href="https://areej.is-a.dev/" />
+  <link rel="alternate" hreflang="x-default" href="https://areej.is-a.dev/" />
+  <link rel="preload" as="image" href="images/profile1.webp" fetchpriority="high" />
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=8" />
 
   <meta property="og:type" content="website" />
@@ -22,6 +26,9 @@
   <meta property="og:description"
     content="أريج عوكل، مطوّرة Full Stack من فلسطين بخبرة أكثر من 3 سنوات. أطوّر تطبيقات ويب ولوحات تحكم وصفحات هبوط بـ Laravel وReact. ناقش مشروعك معي اليوم." />
   <meta property="og:image" content="https://areej.is-a.dev/images/profile1.webp" />
+  <meta property="og:image:type" content="image/webp" />
+  <meta property="og:image:width" content="800" />
+  <meta property="og:image:height" content="800" />
   <meta property="og:image:alt" content="أريج عوكل — مطوّرة Full Stack تطور تطبيقات ويب بـ Laravel وReact" />
   <meta property="og:url" content="https://areej.is-a.dev/" />
   <meta property="og:locale" content="ar_AR" />
@@ -42,7 +49,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=23" />
+  <link rel="stylesheet" href="css/styles.css?v=24" />
 
   <script>
     (function () {
@@ -186,6 +193,14 @@
   ]
 }
 </script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ar","mainEntity":[
+{"@type":"Question","name":"كم تكلفة تطوير موقع أو تطبيق ويب؟","acceptedAnswer":{"@type":"Answer","text":"تعتمد التكلفة على حجم المشروع وعدد الصفحات والميزات المطلوبة. بعد فهم الفكرة ترسل أريج عوكل عرض سعر مكتوباً دون التزام."}},
+{"@type":"Question","name":"كم يستغرق تطوير المشروع وتسليمه؟","acceptedAnswer":{"@type":"Answer","text":"يختلف الوقت بين صفحة هبوط وتطبيق ويب متكامل. بعد جلسة الفهم تحصل على جدول زمني واقعي بمراحل واضحة."}},
+{"@type":"Question","name":"هل تعمل أريج عوكل مع عملاء خارج فلسطين؟","acceptedAnswer":{"@type":"Answer","text":"نعم، تعمل عن بُعد مع عملاء من مختلف البلدان العربية وحول العالم عبر البريد الإلكتروني وواتساب ومكالمات الفيديو."}},
+{"@type":"Question","name":"كيف تتم عملية الدفع؟","acceptedAnswer":{"@type":"Answer","text":"دفعة أولى 30% لبدء العمل، ثم نموذج أولي للمراجعة، ويُسدَّد المتبقي بعد اعتماد الاتجاه ومراجعة النتيجة النهائية."}}
+]}
+  </script>
 </head>
 
 <body>
@@ -301,6 +316,7 @@
             </a>
           </div>
 
+                    <p class="hero__paths"><span data-i18n="hero.paths.label">من أين تبدأ؟</span> <a href="#services" data-i18n="hero.paths.client">عندي مشروع ويب</a> <span aria-hidden="true">·</span> <a href="files/Areej-Oukal-CV.pdf" download data-i18n="hero.paths.recruiter">أبحث عن مطوّرة لفريقي</a> <span aria-hidden="true">·</span> <a href="#development" data-i18n="hero.paths.dev">أريد رؤية الكود والأعمال</a></p>
           <div class="hero__quicklinks">
             <a href="https://github.com/areejoukal" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://www.linkedin.com/in/areejoukal" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -541,7 +557,8 @@
               </div>
               <h3 class="project__title"><a href="https://loqma-optimized-lqxe.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="dev.loqma.title">لُقمة — موقع مطعم عربي معاصر</a></h3>
               <p class="project__desc" data-i18n="dev.loqma.desc">واجهة موقع مطعم عربي تفاعلية: قائمة طعام قابلة للبحث الفوري، وسلة لاختيار الأطباق، وقائمة مفضلة، بالعربية والإنجليزية مع وضع فاتح وداكن وتجربة متجاوبة على كل الشاشات.</p>
-              <ul class="project__tech" role="list" lang="en" dir="ltr">
+              <dl class="project__case"><div><dt data-i18n="case.label.problem">المشكلة</dt><dd data-i18n="case.loqma.problem">زائر المطعم يحتاج يصل لطبقه بسرعة من جواله دون تيه في قائمة طويلة.</dd></div><div><dt data-i18n="case.label.decision">قراري</dt><dd data-i18n="case.loqma.decision">بحث فوري وسلة ومفضلة في واجهة عربية/إنجليزية خفيفة، ثم إعادة تصميم وتحسين سرعة وSEO للنسخة الحالية.</dd></div><div><dt data-i18n="case.label.value">القيمة</dt><dd data-i18n="case.loqma.value">تجربة طلب أوضح على كل الشاشات، وموقع أسرع يقدّم المطعم بثقة.</dd></div></dl>
+                            <ul class="project__tech" role="list" lang="en" dir="ltr">
                 <li>React</li>
               </ul>
 
@@ -584,7 +601,8 @@
               </div>
               <h3 class="project__title"><a href="https://next-app-iota-jade.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="dev.next.title">NEXT — منصة تقييم تكيفي بالعربية</a></h3>
               <p class="project__desc" data-i18n="dev.next.desc">منصة عربية بالكامل باتجاه RTL بتقييم تكيفي يساعد المستخدم على فهم وضعه وتحديد خطوته التالية، تعمل كتطبيق ويب تقدمي (PWA)، بتجربة كاملة من البداية حتى لوحة التحكم.</p>
-              <ul class="project__tech" role="list" lang="en" dir="ltr">
+              <dl class="project__case"><div><dt data-i18n="case.label.problem">المشكلة</dt><dd data-i18n="case.next.problem">تقييم عربي طويل قد يربك المستخدم قبل أن يصل لنتيجته وخطوته التالية.</dd></div><div><dt data-i18n="case.label.decision">قراري</dt><dd data-i18n="case.next.decision">أسئلة تكيفية باتجاه RTL كامل وتجربة PWA تقود المستخدم خطوة بخطوة حتى لوحة التحكم.</dd></div><div><dt data-i18n="case.label.value">القيمة</dt><dd data-i18n="case.next.value">رحلة أقصر وأوضح، ونتيجة يفهمها المستخدم ويعرف ما بعدها.</dd></div></dl>
+                            <ul class="project__tech" role="list" lang="en" dir="ltr">
                 <li>JavaScript</li>
                 <li>HTML5</li>
                 <li>CSS3</li>
@@ -630,7 +648,8 @@
               </div>
               <h3 class="project__title"><a href="https://taskmanager200.netlify.app/#/dashboard" target="_blank" rel="noopener noreferrer" data-i18n="dev.mihwar.title">محور — تطبيق إدارة مهام بلوحة تحكم</a></h3>
               <p class="project__desc" data-i18n="dev.mihwar.desc">تطبيق إدارة مهام Full Stack بواجهة عربية أنيقة ونظام خلفي متكامل: تسجيل دخول آمن، تنظيم المهام وتتبّع التقدّم، ولوحة تحكم تفاعلية تعطي المستخدم صورة واضحة عن يومه وأهدافه.</p>
-              <ul class="project__tech" role="list" lang="en" dir="ltr">
+              <dl class="project__case"><div><dt data-i18n="case.label.problem">المشكلة</dt><dd data-i18n="case.mihwar.problem">إدارة المهام اليومية تحتاج حسابًا آمنًا وصورة واحدة واضحة عن التقدّم، لا قوائم متناثرة.</dd></div><div><dt data-i18n="case.label.decision">قراري</dt><dd data-i18n="case.mihwar.decision">بناء الطبقات كاملة — واجهة React، ونظام Laravel، وREST API، وقاعدة MySQL — بلوحة تحكم واحدة.</dd></div><div><dt data-i18n="case.label.value">القيمة</dt><dd data-i18n="case.mihwar.value">دليل عملي على مشروع Full Stack متكامل من تسجيل الدخول إلى البيانات.</dd></div></dl>
+                            <ul class="project__tech" role="list" lang="en" dir="ltr">
                 <li>Laravel</li>
                 <li>MySQL</li>
                 <li>REST API</li>
@@ -1043,13 +1062,13 @@
 
             <div class="form__row">
               <div class="form__group">
-                <label for="name" data-i18n="form.name">اسمك</label>
+                <label for="name"><span data-i18n="form.name">اسمك</span> <span aria-hidden="true">*</span></label>
                 <input type="text" id="name" name="name" maxlength="80" autocomplete="name" placeholder="مثال: محمد أحمد"
                   required aria-describedby="err-name" data-i18n-attr="placeholder:form.namePlaceholder" />
                 <span class="form__error" id="err-name" data-error="name"></span>
               </div>
               <div class="form__group">
-                <label for="email" data-i18n="form.email">بريدك الإلكتروني</label>
+                <label for="email"><span data-i18n="form.email">بريدك الإلكتروني</span> <span aria-hidden="true">*</span></label>
                 <input type="email" id="email" name="email" dir="ltr" maxlength="120" autocomplete="email"
                   placeholder="you@gmail.com" required aria-describedby="err-email" />
                 <span class="form__error" id="err-email" data-error="email"></span>
@@ -1057,7 +1076,7 @@
             </div>
 
             <div class="form__group">
-              <label for="subject" data-i18n="form.subject">نوع المشروع</label>
+              <label for="subject"><span data-i18n="form.subject">نوع المشروع</span> <span aria-hidden="true">*</span></label>
               <select id="subject" name="subject" required aria-describedby="err-subject">
                 <option value="" disabled selected data-i18n="form.type.placeholder">اختر نوع المشروع الذي تحتاجه</option>
                 <option value="landing" data-i18n="form.type.landing">صفحة هبوط</option>
@@ -1086,13 +1105,14 @@
             </div>
 
             <div class="form__group">
-              <label for="message" data-i18n="form.message">تفاصيل مشروعك</label>
+              <label for="message"><span data-i18n="form.message">تفاصيل مشروعك</span> <span aria-hidden="true">*</span></label>
               <textarea id="message" name="message" rows="5" maxlength="1000"
                 placeholder="اكتب فكرة المشروع، والجمهور المستهدف، وأهم الميزات التي تحتاجها، والموعد الذي تتمنى الإطلاق فيه..." required
                 aria-describedby="err-message" data-i18n-attr="placeholder:form.messagePlaceholder"></textarea>
               <span class="form__error" id="err-message" data-error="message"></span>
             </div>
 
+            <p class="form__hint" data-i18n="form.hint">الحقول المعلّمة بـ * مطلوبة. بعد الإرسال أرد عليك شخصيًا خلال ساعتين بأسئلة توضيحية وخطوة تالية واضحة — دون أي التزام منك.</p>
             <button type="submit" class="btn btn--primary btn--full" id="submit-btn"><span data-i18n="form.submit">أرسل رسالتك</span></button>
             <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
           </form>
@@ -1204,7 +1224,7 @@
   <button class="to-top" id="to-top" type="button" aria-label="العودة إلى أعلى الصفحة"
     data-i18n-attr="aria-label:toTop">↑</button>
 
-  <script src="js/LTR.js?v=6" defer></script>
+  <script src="js/LTR.js?v=7" defer></script>
   <script src="js/script.js?v=9" defer></script>
 </body>
 

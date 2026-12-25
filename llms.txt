@@ -1,0 +1,23 @@
+# Areej Oukal — Full Stack Developer
+
+> Areej Oukal (أريج عوكل) is a Palestinian Full Stack Developer with 3+ years of experience building web apps, dashboards, and landing pages with Laravel, React, and MySQL, from frontend to database. She works remotely with clients worldwide and replies personally within 2 hours.
+
+## Services
+- Web app and website development (Full Stack)
+- Frontend development with React (Arabic RTL and English)
+- Backend development with Laravel and REST APIs
+- MySQL database design
+
+## Selected work
+- Loqma: Arabic restaurant website with instant search, basket, and wishlist — https://loqma-optimized-lqxe.vercel.app/
+- NEXT: fully RTL Arabic adaptive-assessment platform (PWA) — https://next-app-iota-jade.vercel.app/
+- Mihwar: Full Stack task-management app with dashboard (Laravel, React, MySQL) — https://taskmanager200.netlify.app/#/dashboard
+
+## Contact
+- Website: https://areej.is-a.dev/
+- Email: areejoukal@gmail.com
+- WhatsApp: +972 59 957 4129
+- GitHub: https://github.com/areejoukal
+- LinkedIn: https://www.linkedin.com/in/areejoukal
+- Mostaql: https://mostaql.com/u/areejoukal
+- Khamsat: https://khamsat.com/user/areejoukal
