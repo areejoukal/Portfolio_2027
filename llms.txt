@@ -1,17 +1,18 @@
 # Areej Oukal — Full Stack Developer
 
-> Areej Oukal (أريج عوكل) is a Palestinian Full Stack Developer with 3+ years of experience building web apps, dashboards, and landing pages with Laravel, React, and MySQL, from frontend to database. She works remotely with clients worldwide and replies personally within 2 hours.
+> Have a website or app idea? Areej Oukal (أريج عوكل) is a Palestinian Full Stack Developer with 3+ years of experience. She builds the whole project herself with Laravel, React, and MySQL — interface, backend, and database — so clients deal with one person from first message to launch. Written quote first, prototype before paying in full, personal reply within 2 hours.
 
 ## Services
-- Web app and website development (Full Stack)
-- Frontend development with React (Arabic RTL and English)
-- Backend development with Laravel and REST APIs
-- MySQL database design
+- Web app and website development (Full Stack): an interface that convinces visitors, a system that runs the work, data that grows with the project
+- Frontend development with React (Arabic RTL and English), including landing pages that lead visitors to contact you
+- Backend development with Laravel and REST APIs: accounts, roles, and dashboards
+- MySQL database design: organized data, so later changes stay simple
 
 ## Selected work
-- Loqma: Arabic restaurant website with instant search, basket, and wishlist — https://loqma-optimized-lqxe.vercel.app/
-- NEXT: fully RTL Arabic adaptive-assessment platform (PWA) — https://next-app-iota-jade.vercel.app/
+- Loqma: Arabic restaurant website where visitors find a dish fast and build their order — https://loqma-optimized-lqxe.vercel.app/
+- NEXT: fully RTL Arabic adaptive-assessment platform (PWA), fewer questions and a clear result — https://next-app-iota-jade.vercel.app/
 - Mihwar: Full Stack task-management app with dashboard (Laravel, React, MySQL) — https://taskmanager200.netlify.app/#/dashboard
+- Personal website: https://areej.is-a.dev/
 
 ## Contact
 - Website: https://areej.is-a.dev/
