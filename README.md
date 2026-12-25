@@ -1,6 +1,6 @@
 # Areej Oukal — Portfolio Website
 
-الموقع الشخصي لأريج عوكل — مطوّرة Full Stack
+الموقع الشخصي لأريج عوكل — مطورة Full Stack
 
 **Live site:** https://areej.is-a.dev/
 

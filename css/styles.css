@@ -363,7 +363,7 @@ em {
   padding: 14px 0;
   padding-top: max(14px, env(safe-area-inset-top));
   transition: var(--t);
-  /* بدون backdrop-filter: إنه يحوّل الشريط إلى مرجع لعناصر fixed داخله
+  /* بدون backdrop-filter: إنه يحول الشريط إلى مرجع لعناصر fixed داخله
      فينكمش لوح قائمة الجوال وطبقة التعتيم إلى ارتفاع الشريط فقط */
   background: var(--overlay-bg-solid);
   border-bottom: 1px solid transparent
@@ -2327,7 +2327,7 @@ html.no-anim .stagger>* {
     display: flex
   }
 
-  /* ✅ إظهار "مطوّرة ومصمّمة مواقع" بحجم أصغر بدل إخفائها */
+  /* ✅ إظهار "مطورة ومصممة مواقع" بحجم أصغر بدل إخفائها */
   .brand__text small {
     font-size: 12px;
     line-height: 1.25;

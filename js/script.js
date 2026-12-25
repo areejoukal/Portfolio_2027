@@ -422,7 +422,7 @@
     list.hidden = false;
     currentOpen = menu;
 
-    // ركّز على أول عنصر للوصول بالكيبورد
+    // ركز على أول عنصر للوصول بالكيبورد
     const firstItem = list.querySelector('a');
     if (firstItem) firstItem.focus({ preventScroll: true });
   }
