@@ -1,32 +1,68 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="light">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action 'self'; base-uri 'self'; object-src 'none'">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>أريج عوكل | مطوّرة Full Stack — React وLaravel</title>
-  <meta name="description" content="أريج عوكل، مطوّرة Full Stack من فلسطين. أبني المواقع ولوحات التحكم وصفحات الهبوط بـ React وLaravel وMySQL. شاهد أعمالي وناقش مشروعك معي.">
-  <link rel="canonical" href="https://areej.is-a.dev/">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="أريج عوكل | مطوّرة Full Stack — React وLaravel">
-  <meta property="og:description" content="أريج عوكل، مطوّرة Full Stack من فلسطين. أبني المواقع ولوحات التحكم وصفحات الهبوط بـ React وLaravel وMySQL. شاهد أعمالي وناقش مشروعك معي.">
-  <meta property="og:url" content="https://areej.is-a.dev/">
-  <meta property="og:image" content="https://areej.is-a.dev/images/og.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:locale" content="ar_AR">
-  <meta name="twitter:card" content="summary_large_image">
-  <script src="js/theme.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/en.js" defer></script>
-  <script src="js/main.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>أريج عوكل | مطوّرة Full Stack — تطبيقات ويب بـ Laravel وReact</title>
+  <meta name="description"
+    content="أريج عوكل، مطوّرة Full Stack من فلسطين بخبرة أكثر من 3 سنوات. أطوّر تطبيقات ويب ولوحات تحكم وصفحات هبوط بـ Laravel وReact. ناقش مشروعك معي اليوم." />
+  <meta name="keywords"
+    content="أريج عوكل, Areej Oukal, مطوّرة Full Stack, Full Stack Developer, تطوير تطبيقات ويب, تطوير مواقع, لوحات تحكم, صفحات هبوط, تطوير واجهات أمامية, تطوير أنظمة خلفية, تصميم قواعد بيانات, Laravel, React, JavaScript, PHP, MySQL, REST API, مطوّرة ويب فلسطين, عمل حر" />
+  <meta name="author" content="أريج عوكل | Areej Oukal" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#121214" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="canonical" href="https://areej.is-a.dev/" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=8" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="أريج عوكل | Areej Oukal" />
+  <meta property="og:title" content="أريج عوكل | مطوّرة Full Stack — تطبيقات ويب بـ Laravel وReact" />
+  <meta property="og:description"
+    content="أريج عوكل، مطوّرة Full Stack من فلسطين بخبرة أكثر من 3 سنوات. أطوّر تطبيقات ويب ولوحات تحكم وصفحات هبوط بـ Laravel وReact. ناقش مشروعك معي اليوم." />
+  <meta property="og:image" content="https://areej.is-a.dev/images/profile1.webp" />
+  <meta property="og:image:alt" content="أريج عوكل — مطوّرة Full Stack تطور تطبيقات ويب بـ Laravel وReact" />
+  <meta property="og:url" content="https://areej.is-a.dev/" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="أريج عوكل | مطوّرة Full Stack — تطبيقات ويب بـ Laravel وReact" />
+  <meta name="twitter:description"
+    content="أريج عوكل، مطوّرة Full Stack من فلسطين بخبرة أكثر من 3 سنوات. أطوّر تطبيقات ويب ولوحات تحكم وصفحات هبوط بـ Laravel وReact. ناقش مشروعك معي اليوم." />
+  <meta name="twitter:image:alt" content="أريج عوكل — مطوّرة Full Stack تطور تطبيقات ويب بـ Laravel وReact" />
+  <meta name="twitter:image" content="https://areej.is-a.dev/images/profile1.webp" />
+
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; script-src 'self' 'unsafe-inline'; connect-src 'self' https://api.web3forms.com; form-action 'self'; base-uri 'self'; upgrade-insecure-requests;" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=22" />
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      try {
+        var t = localStorage.getItem('theme');
+        var theme = (t === 'light' || t === 'dark') ? t
+          : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        d.setAttribute('data-theme', theme);
+
+        var l = localStorage.getItem('lang');
+        var lang = (l === 'ar' || l === 'en') ? l : 'ar';
+        d.setAttribute('lang', lang);
+        d.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      } catch (e) { }
+      d.classList.add('js-ready');
+      setTimeout(function () { if (!window.__portfolioReady) d.classList.add('no-anim'); }, 4000);
+    })();
+  </script>
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -151,275 +187,1025 @@
 }
 </script>
 </head>
-<body>
-  <a class="skip" href="#main" data-i18n="t71">تخطَّ إلى المحتوى</a>
 
-  <header class="header">
-    <div class="wrap header__row">
-      <a class="brand" href="#main"><span class="brand__text"><span class="brand__name" data-i18n="t72">أريج عوكل</span><span class="brand__role" dir="ltr">FULL STACK DEVELOPER</span></span></a>
-      <nav id="nav" class="nav" aria-label="التنقل الرئيسي" data-i18n-attr="aria-label:t73"><ul><li><a href="#work" data-i18n="t74">الأعمال</a></li><li><a href="#skills" data-i18n="t114">المهارات</a></li><li><a href="#decisions" data-i18n="t144">قراراتي التقنية</a></li><li><a href="#services" data-i18n="t75">الخدمات</a></li><li><a href="#platforms" data-i18n="t115">المنصات</a></li><li><a href="#process" data-i18n="t76">طريقة العمل</a></li><li><a href="#about" data-i18n="t77">عني</a></li><li><a href="#contact" data-i18n="t78">تواصل</a></li></ul></nav>
-      <div class="header__tools">
-        <button type="button" class="tool" id="lang" aria-label="EN: Switch to English">EN</button>
-        <button type="button" class="tool" id="theme" aria-label="تبديل الوضع الداكن" data-i18n-attr="aria-label:t79" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
-        <button type="button" class="tool tool--menu" id="menu" aria-controls="nav" aria-expanded="false" aria-label="القائمة" data-i18n-attr="aria-label:t80">☰</button>
+<body>
+
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">تخطَّ إلى المحتوى الرئيسي</a>
+
+  <!-- ==================== Topbar ==================== -->
+  <header class="topbar" id="topbar">
+    <div class="topbar__inner container">
+      <a href="#home" class="brand">
+        <span class="brand__text">
+          <strong data-i18n="brand.name">أريج عوكل</strong>
+          <small data-i18n="brand.role">مطوّرة Full Stack</small>
+        </span>
+      </a>
+
+      <div class="nav-overlay" id="nav-overlay" hidden></div>
+      <nav class="nav" id="nav-panel" aria-label="التنقل الرئيسي في موقع أريج عوكل" data-i18n-attr="aria-label:nav.ariaMain">
+        <div class="nav__head">
+          <span class="nav__brand">
+            <span class="brand__text">
+              <strong data-i18n="brand.name">أريج عوكل</strong>
+              <small data-i18n="brand.role">مطوّرة Full Stack</small>
+            </span>
+          </span>
+          <button class="nav__close" id="nav-close" type="button" aria-label="إغلاق القائمة"
+            data-i18n-attr="aria-label:nav.close">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+        <ul class="nav__list" id="nav-list" role="list">
+          <li><a href="#home" class="nav__link active" data-i18n="nav.home">الرئيسية</a></li>
+          <li><a href="#about" class="nav__link" data-i18n="nav.about">نبذة عني</a></li>
+          <li><a href="#skills" class="nav__link" data-i18n="nav.skills">مهاراتي</a></li>
+          <li><a href="#development" class="nav__link" data-i18n="nav.dev">أعمالي</a></li>
+          <li><a href="#services" class="nav__link" data-i18n="nav.services">الخدمات</a></li>
+          <li><a href="#platforms" class="nav__link" data-i18n="nav.platforms">منصات العمل الحر</a></li>
+          <li><a href="#contact" class="nav__link" data-i18n="nav.contact">تواصل</a></li>
+        </ul>
+        <div class="nav__foot">
+          <p class="nav__foot-title" data-i18n="nav.footTitle">تواصل سريع</p>
+          <div class="nav__foot-links">
+            <a href="mailto:areejoukal@gmail.com" data-i18n="contact.email">البريد الإلكتروني</a>
+            <a href="https://wa.me/972599574129" target="_blank" rel="noopener noreferrer"
+              data-i18n="contact.whatsapp">واتساب</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="topbar__actions">
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch to English"
+          title="English / العربية">
+          <span class="lang-toggle__label" data-i18n="lang.label">EN</span>
+        </button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="التبديل بين الوضع الفاتح والداكن"
+          aria-pressed="false" title="التبديل بين الوضع الفاتح والداكن" data-i18n-attr="aria-label:theme.toggle,title:theme.toggleTitle">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8" />
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" width="18" height="18" viewBox="0 0 24 24"
+            fill="none" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" stroke="currentColor" stroke-width="1.8"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn--primary btn--sm" data-i18n="cta.freeQuote">ناقش مشروعك معي</a>
+        <button class="burger" id="burger" type="button" aria-label="فتح القائمة" aria-expanded="false"
+          aria-controls="nav-panel"
+          data-i18n-attr="aria-label:nav.burger"><span></span><span></span><span></span></button>
       </div>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero wrap golden">
-      <div>
-        <p class="meta" data-i18n="t81">مطوّرة برمجيات · Full Stack</p>
-        <h1 data-i18n="t82">أبني مواقع وأنظمة ويب <em>من الواجهة إلى قاعدة البيانات</em></h1>
-        <p class="lead" data-i18n="t83">أنا أريج عوكل. أحوّل فكرتك إلى منتج سريع وواضح بـ React وLaravel وMySQL، وتتعامل معي مباشرة من أول رسالة حتى الإطلاق.</p>
-        <div class="actions">
-          <a class="btn btn--primary" href="#contact" data-i18n="t84">ناقش مشروعك</a>
-          <a class="btn" href="#work" data-i18n="t85">شاهد الأعمال</a>
-          <a class="link" href="files/Areej-Oukal-CV.pdf" download data-i18n="t86">تنزيل السيرة الذاتية</a>
-        </div>
-        <ul class="trust"><li data-i18n="t116">رد شخصي خلال ساعتين</li><li data-i18n="t117">نموذج أولي تراجعه قبل دفع المبلغ كاملًا</li><li data-i18n="t118">دعم بعد الإطلاق</li></ul>
-      </div>
-      <div class="hero__side">
-      <div class="portrait">
-        <img src="images/profile1.webp" width="800" height="800" alt="أريج عوكل" data-i18n-attr="alt:t95" fetchpriority="high">
-        <div><strong data-i18n="t72">أريج عوكل</strong><span data-i18n="t119">مطوّرة Full Stack · فلسطين، أعمل عن بُعد حول العالم</span></div>
-      </div>
-      <aside class="layers" aria-labelledby="layers-title">
-        <h2 id="layers-title" data-i18n="t87">ثلاث طبقات، مسؤولة واحدة</h2>
-        <ol>
-            <li>
-              <span class="layers__code" dir="ltr">UI</span>
-              <div><strong data-i18n="t26">الواجهة الأمامية</strong><span dir="ltr">React · JavaScript · HTML · CSS</span></div>
-            </li>
-            <li>
-              <span class="layers__code" dir="ltr">API</span>
-              <div><strong data-i18n="t27">النظام الخلفي</strong><span dir="ltr">PHP · Laravel · REST API</span></div>
-            </li>
-            <li>
-              <span class="layers__code" dir="ltr">DB</span>
-              <div><strong data-i18n="t28">قاعدة البيانات</strong><span dir="ltr">MySQL</span></div>
-            </li>
-        </ol>
-      </aside>
-      </div>
-      <p class="hero__tech" dir="ltr" aria-hidden="true"><span>Laravel</span><span>React</span><span>MySQL</span><span>PHP</span><span>REST API</span><span>JavaScript</span></p>
-    </section>
+  <main id="main" tabindex="-1">
 
+    <!-- ==================== Hero ==================== -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"><span class="hero__glow hero__glow--1"></span><span
+          class="hero__glow hero__glow--2"></span><span class="hero__grid"></span></div>
 
-    <div class="wave w-hero-band" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 58 C220 108 460 6 720 44 C980 82 1220 14 1440 56 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 50 C220 100 460 -2 720 36 C980 74 1220 6 1440 48"/></svg></div>
-    <div class="name-band"><div class="wrap name-band__row"><span class="motif" aria-hidden="true"><i></i><i></i><i></i></span><p class="name-band__name" data-i18n="t72">أريج عوكل</p><p class="name-band__role" dir="ltr">FULL STACK DEVELOPER</p></div></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
 
-    <div class="wave w-dark-bg" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 40 C240 -6 480 92 720 54 C960 16 1200 96 1440 42 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 32 C240 -14 480 84 720 46 C960 8 1200 88 1440 34"/></svg></div>
-    <section class="section" id="work">
-      <div class="wrap">
-        <header class="head"><span class="motif" aria-hidden="true"><i></i><i></i><i></i></span><h2 data-i18n="t88">أعمال مختارة</h2><p class="muted" data-i18n="t89">العمل قبل السيرة: ثلاثة مشاريع حية، كل واحد بمشكلته وقراري ونتيجته، ويمكنك تجربتها الآن.</p></header>
-        <article class="project project--featured">
-          <a class="project__media" href="https://loqma-optimized-lqxe.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-            <img src="images/work-loqma.webp" srcset="images/work-loqma-800.webp 800w, images/work-loqma.webp 1600w" sizes="(min-width: 900px) 900px, 100vw" width="1600" height="989" alt="" loading="lazy" decoding="async">
-          </a>
-          <div class="project__body">
-            <p class="meta"><span class="badge" data-i18n="t157">المشروع الرئيسي</span> <span data-i18n="t22">واجهة أمامية · 2026</span></p>
-            <h3 data-i18n="t23">لُقمة: موقع مطعم عربي معاصر</h3>
-            <p class="muted" data-i18n="t24">موقع مطعم تفاعلي بالعربية والإنجليزية، مع وضع فاتح وداكن.</p>
-            <dl class="case">
-              <div><dt data-i18n="t145">المشكلة</dt><dd data-i18n="t148">موقع مطعم يحتاج تجربة عربية وإنجليزية سريعة وواضحة، يجد فيها الزائر طبقه ويطلب دون احتكاك.</dd></div>
-              <div><dt data-i18n="t146">قراري</dt><dd data-i18n="t149">أعدت تصميم الواجهة وحسّنت السرعة وبنية SEO، مع بحث فوري وسلة ومفضلة ووضع فاتح وداكن.</dd></div>
-              <div><dt data-i18n="t147">النتيجة</dt><dd data-i18n="t150">نسخة محسّنة حية الآن، متجاوبة على كل الشاشات وبنية أنظف يسهل تطويرها لاحقًا.</dd></div>
-            </dl>
-            <ul class="tags" dir="ltr" lang="en"><li>React</li></ul>
-            <div class="actions">
-              <a class="btn btn--primary" href="https://loqma-optimized-lqxe.vercel.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="t25">زيارة الموقع</span> ↗</a>
-              <a class="link" href="https://github.com/areejoukal/loqma" target="_blank" rel="noopener noreferrer"><span data-i18n="t21">عرض الكود</span> ↗</a>
-            </div>
-          </div>
-        </article>
-        <div class="work-grid">
-        <article class="project">
-          <a class="project__media" href="https://taskmanager200.netlify.app/#/dashboard" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-            <img src="images/work-mihwar.webp" srcset="images/work-mihwar-800.webp 800w, images/work-mihwar.webp 1600w" sizes="(min-width: 900px) 680px, 100vw" width="1600" height="989" alt="" loading="lazy" decoding="async">
-          </a>
-          <div class="project__body">
-            <p class="meta" data-i18n="t6">Full Stack · 2026</p>
-            <h3 data-i18n="t7">محور: تطبيق إدارة مهام بلوحة تحكم</h3>
-            <p class="muted" data-i18n="t8">تطبيق لتنظيم المهام وتتبّع التقدّم، بواجهة عربية ونظام خلفي متكامل.</p>
-            <dl class="case">
-              <div><dt data-i18n="t145">المشكلة</dt><dd data-i18n="t151">مهام مبعثرة يصعب تتبّع تقدّمها، دون صورة واحدة تلخّص يوم المستخدم وأهدافه.</dd></div>
-              <div><dt data-i18n="t146">قراري</dt><dd data-i18n="t152">بنيته Full Stack كاملًا: واجهة React ونظام Laravel عبر REST API وقاعدة MySQL، مع تسجيل دخول آمن.</dd></div>
-              <div><dt data-i18n="t147">النتيجة</dt><dd data-i18n="t153">تطبيق حي بلوحة تحكم تفاعلية تنظّم المهام وتتتبّع التقدّم من مكان واحد.</dd></div>
-            </dl>
-            <ul class="tags" dir="ltr" lang="en"><li>React</li><li>JavaScript</li><li>Laravel</li><li>REST API</li><li>MySQL</li></ul>
-            <div class="actions">
-              <a class="btn btn--primary" href="https://taskmanager200.netlify.app/#/dashboard" target="_blank" rel="noopener noreferrer"><span data-i18n="t9">تجربة التطبيق</span> ↗</a>
-              <a class="link" href="https://github.com/areejoukal/task-manager-frontend" target="_blank" rel="noopener noreferrer"><span data-i18n="t4">كود الواجهة</span> ↗</a><a class="link" href="https://github.com/areejoukal/task-manager-api" target="_blank" rel="noopener noreferrer"><span data-i18n="t5">كود الخادم</span> ↗</a>
-            </div>
-          </div>
-        </article>
-        <article class="project">
-          <a class="project__media" href="https://next-app-iota-jade.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-            <img src="images/work-next.webp" srcset="images/work-next-800.webp 800w, images/work-next.webp 1600w" sizes="(min-width: 900px) 680px, 100vw" width="1600" height="989" alt="" loading="lazy" decoding="async">
-          </a>
-          <div class="project__body">
-            <p class="meta" data-i18n="t14">واجهة أمامية · PWA · 2026</p>
-            <h3 data-i18n="t15">NEXT: منصة تقييم تكيفي بالعربية</h3>
-            <p class="muted" data-i18n="t16">منصة عربية تساعد المستخدم على فهم وضعه وتحديد خطوته التالية.</p>
-            <dl class="case">
-              <div><dt data-i18n="t145">المشكلة</dt><dd data-i18n="t154">مستخدم عربي يحتاج أن يفهم وضعه الحالي ويحدد خطوته التالية، دون استبيان طويل وممل.</dd></div>
-              <div><dt data-i18n="t146">قراري</dt><dd data-i18n="t155">صممت أسئلة تتكيّف مع إجاباته، بواجهة RTL كاملة وتجربة تطبيق ويب تقدمي PWA.</dd></div>
-              <div><dt data-i18n="t147">النتيجة</dt><dd data-i18n="t156">منصة عربية حية قابلة للتثبيت على الجوال، تقود المستخدم لخطوة تالية واضحة.</dd></div>
-            </dl>
-            <ul class="tags" dir="ltr" lang="en"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>PWA</li></ul>
-            <div class="actions">
-              <a class="btn btn--primary" href="https://next-app-iota-jade.vercel.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="t17">زيارة المنصة</span> ↗</a>
-              <a class="link" href="https://github.com/areejoukal/NextProject" target="_blank" rel="noopener noreferrer"><span data-i18n="t13">عرض الكود</span> ↗</a>
-            </div>
-          </div>
-        </article>
-        </div>
-      </div>
-    </section>
+          <h1 class="hero__title" data-i18n-html="hero.title">أبني تطبيقات ويب متكاملة، <em>من الواجهة إلى قاعدة البيانات</em></h1>
 
+          <p class="hero__lead" data-i18n="hero.lead">أنا أريج عوكل، مطوّرة Full Stack بخبرة أكثر من 3 سنوات. أطوّر تطبيقات ويب ولوحات تحكم وصفحات هبوط بـ Laravel وReact، مبنية لتكون سريعة ومتجاوبة مع كل الشاشات، وتقدّم مشروعك بثقة أمام زوّارك.</p>
 
-    <div class="wave w-bg-soft" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 58 C220 108 460 6 720 44 C980 82 1220 14 1440 56 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 50 C220 100 460 -2 720 36 C980 74 1220 6 1440 48"/></svg></div>
-    <section class="section section--soft" id="skills">
-      <div class="wrap">
-        <header class="head"><span class="motif" aria-hidden="true"><i></i><i></i><i></i></span><h2 data-i18n="t120">مهاراتي — تقنيات أبني بها مشروعك كاملًا</h2><p class="muted" data-i18n="t121">واجهة يراها عميلك، ونظام خلفي يدير عملك، وقاعدة بيانات تحفظ بياناتك بأمان.</p></header>
-        <div class="skill-grid">
-          <article class="skill"><h3 dir="ltr">Frontend</h3><p class="muted" data-i18n="t122">واجهات متجاوبة وسريعة بالعربية والإنجليزية وعلى كل أحجام الشاشات.</p><ul class="tags" dir="ltr" lang="en"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React.js</li></ul></article>
-          <article class="skill"><h3 dir="ltr">Backend</h3><p class="muted" data-i18n="t123">أنظمة خلفية منظمة مع واجهات REST API آمنة تصل الواجهة بالبيانات دون تعقيد.</p><ul class="tags" dir="ltr" lang="en"><li>PHP</li><li>Laravel</li><li>REST APIs</li></ul></article>
-          <article class="skill"><h3 dir="ltr">Database</h3><p class="muted" data-i18n="t124">تصميم قواعد بيانات بعلاقات مدروسة واستعلامات سريعة، تبقى نظيفة كلما كبر مشروعك.</p><ul class="tags" dir="ltr" lang="en"><li>MySQL</li></ul></article>
-          <article class="skill"><h3 dir="ltr">Tools</h3><p class="muted" data-i18n="t125">إدارة إصدارات الكود، فتتابع تقدّم مشروعك خطوة بخطوة وبشفافية كاملة.</p><ul class="tags" dir="ltr" lang="en"><li>Git</li><li>GitHub</li></ul></article>
-        </div>
-        <ul class="soft">
-          <li><strong data-i18n="t126">حل المشكلات</strong><span data-i18n="t127">أحوّل المتطلبات المعقدة إلى خطوات صغيرة واضحة قابلة للتنفيذ والقياس.</span></li>
-          <li><strong data-i18n="t128">تواصل واضح</strong><span data-i18n="t129">أشرح الخيارات التقنية بلغة بسيطة، وأطلعك على التقدّم أولاً بأول دون أن تسأل.</span></li>
-          <li><strong data-i18n="t130">إدارة الوقت</strong><span data-i18n="t131">أقسّم المشروع إلى مراحل بمواعيد واقعية، فتعرف دائماً أين وصلنا وما التالي.</span></li>
-          <li><strong data-i18n="t132">انتباه للتفاصيل</strong><span data-i18n="t133">أراجع الواجهة والكود والأداء قبل التسليم، لتقليل المفاجآت بعد الإطلاق.</span></li>
-        </ul>
-      </div>
-    </section>
-
-
-    <div class="wave w-soft-bg" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 58 C220 108 460 6 720 44 C980 82 1220 14 1440 56 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 50 C220 100 460 -2 720 36 C980 74 1220 6 1440 48"/></svg></div>
-    <section class="section" id="decisions">
-      <div class="wrap">
-        <header class="head"><span class="motif" aria-hidden="true"><i></i><i></i><i></i></span><h2 data-i18n="t144">قراراتي التقنية</h2><p class="muted" data-i18n="t158">لا أختار التقنية لأنها رائجة، بل لأنها تخدم مشروعك اليوم وغدًا. هذه قراراتي بلغة بسيطة.</p></header>
-        <div class="decisions">
-          <article class="decision"><p class="decision__tech" dir="ltr">Laravel</p><h3 data-i18n="t159">لماذا Laravel للنظام الخلفي؟</h3><p class="muted" data-i18n="t160">لأنه يعطي مشروعك حسابات وصلاحيات وحماية منظمة من أول يوم، وبنية واضحة يسهل على أي مطور صيانتها وتوسيعها لاحقًا دون إعادة بناء.</p></article>
-          <article class="decision"><p class="decision__tech" dir="ltr">React</p><h3 data-i18n="t161">لماذا React للواجهة؟</h3><p class="muted" data-i18n="t162">لأن عميلك يتعامل مع واجهة سريعة تتجاوب فورًا، وبالعربية والإنجليزية وعلى الجوال والحاسوب، دون إعادة تحميل مزعجة عند كل خطوة.</p></article>
-          <article class="decision"><p class="decision__tech" dir="ltr">MySQL</p><h3 data-i18n="t163">لماذا MySQL لبياناتك؟</h3><p class="muted" data-i18n="t164">لأن بيانات عملك تبقى منظمة بعلاقات مدروسة واستعلامات سريعة، فتكبر قاعدة بياناتك مع مشروعك وتبقى نظيفة وسهلة النسخ الاحتياطي.</p></article>
-          <article class="decision"><p class="decision__tech" dir="ltr">REST API</p><h3 data-i18n="t165">لماذا REST API بينهما؟</h3><p class="muted" data-i18n="t166">لأنه يفصل الواجهة عن النظام، فتستطيع لاحقًا إضافة تطبيق جوال أو لوحة جديدة على نفس النظام دون لمس قلب مشروعك.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <div class="wave w-bg-dark" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 40 C240 -6 480 92 720 54 C960 16 1200 96 1440 42 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 32 C240 -14 480 84 720 46 C960 8 1200 88 1440 34"/></svg></div>
-    <section class="section section--dark" id="services">
-      <div class="wrap">
-        <header class="head"><span class="motif" aria-hidden="true"><i></i><i></i><i></i></span><h2 data-i18n="t90">الخدمات</h2><p class="muted" data-i18n="t91">اختر ما يناسب مرحلة مشروعك.</p></header>
-        <ul class="services">
-          <li class="service">
-            <h3 data-i18n="t29">تطبيق ويب كامل</h3>
-            <p class="muted" data-i18n="t30">واجهة ونظام خلفي وقاعدة بيانات في منتج واحد، من الفكرة حتى الإطلاق.</p>
-            <a class="link" href="#contact" data-service="webapp"><span data-i18n="t31">ناقش مشروعك</span></a>
-          </li>
-          <li class="service">
-            <h3 data-i18n="t32">صفحات هبوط ومواقع</h3>
-            <p class="muted" data-i18n="t33">صفحات سريعة ومتجاوبة تشرح عرضك وتقود الزائر إلى التواصل.</p>
-            <a class="link" href="#contact" data-service="landing"><span data-i18n="t34">ناقش مشروعك</span></a>
-          </li>
-          <li class="service">
-            <h3 data-i18n="t35">أنظمة خلفية وواجهات API</h3>
-            <p class="muted" data-i18n="t36">حسابات وصلاحيات ولوحات تحكم وREST API بـ Laravel.</p>
-            <a class="link" href="#contact" data-service="backend"><span data-i18n="t37">ناقش مشروعك</span></a>
-          </li>
-          <li class="service">
-            <h3 data-i18n="t38">تصميم قواعد البيانات</h3>
-            <p class="muted" data-i18n="t39">جداول وعلاقات MySQL منظمة يسهل توسيعها وصيانتها.</p>
-            <a class="link" href="#contact" data-service="database"><span data-i18n="t40">ناقش مشروعك</span></a>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-
-    <div class="wave w-dark-bg" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 58 C220 108 460 6 720 44 C980 82 1220 14 1440 56 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 50 C220 100 460 -2 720 36 C980 74 1220 6 1440 48"/></svg></div>
-    <section class="section" id="platforms">
-      <div class="wrap">
-        <header class="head"><span class="motif" aria-hidden="true"><i></i><i></i><i></i></span><h2 data-i18n="t134">منصات العمل الحر</h2><p class="muted" data-i18n="t135">تفضّل التعاقد عبر منصة؟ تجدني هنا أيضاً.</p></header>
-        <div class="platforms">
-          <article class="platform"><h3 data-i18n="t136">مستقل</h3><p class="muted" data-i18n="t137">ملفي على مستقل لطلب مشاريع تطوير تطبيقات الويب والأنظمة ولوحات التحكم، مع اتفاق واضح على النطاق والمدة داخل المنصة.</p><a class="btn" href="https://mostaql.com/u/areejoukal" target="_blank" rel="noopener noreferrer"><span data-i18n="t138">زيارة ملفي على مستقل</span> ↗</a></article>
-          <article class="platform"><h3 data-i18n="t139">خمسات</h3><p class="muted" data-i18n="t140">خدمات محددة النطاق على خمسات تطلبها مباشرة، مثل تطوير صفحات الهبوط وتطبيقات الويب.</p><a class="btn" href="https://khamsat.com/user/areejoukal" target="_blank" rel="noopener noreferrer"><span data-i18n="t141">زيارة ملفي على خمسات</span> ↗</a></article>
-        </div>
-      </div>
-    </section>
-
-    <div class="wave w-bg-soft" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 40 C240 -6 480 92 720 54 C960 16 1200 96 1440 42 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 32 C240 -14 480 84 720 46 C960 8 1200 88 1440 34"/></svg></div>
-    <section class="section section--soft" id="process">
-      <div class="wrap">
-        <header class="head"><span class="motif" aria-hidden="true"><i></i><i></i><i></i></span><h2 data-i18n="t92">طريقة العمل</h2></header>
-        <ol class="steps"><li><span class="step__n">1</span><h3 data-i18n="t41">ترسل فكرتك</h3><p class="muted" data-i18n="t42">بضعة أسطر عن المشروع وجمهوره، عبر النموذج أو واتساب.</p></li><li><span class="step__n">2</span><h3 data-i18n="t43">أردّ خلال ساعتين</h3><p class="muted" data-i18n="t44">بأسئلة توضيحية أو موعد لمكالمة قصيرة.</p></li><li><span class="step__n">3</span><h3 data-i18n="t45">عرض سعر مكتوب</h3><p class="muted" data-i18n="t46">النطاق والسعر والمدة والمخرجات، دون التزام.</p></li><li><span class="step__n">4</span><h3 data-i18n="t47">نبني ونراجع معاً</h3><p class="muted" data-i18n="t48">نموذج أولي، ثم تطوير مرحلي حتى الإطلاق والدعم.</p></li></ol>
-      </div>
-    </section>
-
-    <div class="wave w-soft-bg" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 58 C220 108 460 6 720 44 C980 82 1220 14 1440 56 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 50 C220 100 460 -2 720 36 C980 74 1220 6 1440 48"/></svg></div>
-    <section class="section" id="about">
-      <div class="wrap golden">
-        <div>
-          <h2 data-i18n="t93">عني</h2>
-          <p class="lead" data-i18n="t94">مطوّرة Full Stack فلسطينية، بخبرة أكثر من 3 سنوات في تطوير تطبيقات الويب. أهتم ببنية واضحة خلف الواجهة بقدر اهتمامي بما يراه المستخدم.</p>
-          <dl class="skills"><div><dt data-i18n="t67">الواجهة</dt><dd dir="ltr">React, JavaScript, HTML5, CSS3</dd></div><div><dt data-i18n="t68">الخادم</dt><dd dir="ltr">PHP, Laravel, REST API</dd></div><div><dt data-i18n="t69">البيانات</dt><dd dir="ltr">MySQL</dd></div><div><dt data-i18n="t70">الأدوات</dt><dd dir="ltr">Git, GitHub</dd></div></dl>
-        </div>
-        <aside class="profile">
-          <img src="images/profile1.webp" width="120" height="120" loading="lazy" alt="أريج عوكل" data-i18n-attr="alt:t95">
-          <h3 data-i18n="t96">الجامعة الإسلامية بغزة</h3>
-          <p class="muted" data-i18n="t97">بكالوريوس تكنولوجيا المعلومات: الوسائط المتعددة وتطوير الويب</p>
-          <p><span data-i18n="t98">المعدل التراكمي</span> <strong dir="ltr">93.55%</strong></p>
-        </aside>
-      </div>
-    </section>
-
-    <div class="wave w-bg-soft" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 40 C240 -6 480 92 720 54 C960 16 1200 96 1440 42 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 32 C240 -14 480 84 720 46 C960 8 1200 88 1440 34"/></svg></div>
-    <section class="section section--soft" id="faq">
-      <div class="wrap golden">
-        <h2 data-i18n="t99">أسئلة شائعة</h2>
-        <div class="faq"><details name="faq"><summary data-i18n="t49">كم تكلفة المشروع؟</summary><p class="muted" data-i18n="t50">تعتمد على الحجم والميزات المطلوبة. بعد أن أفهم فكرتك أرسل لك عرض سعر مكتوباً ومجانياً دون التزام.</p></details><details name="faq"><summary data-i18n="t51">كم يستغرق التنفيذ؟</summary><p class="muted" data-i18n="t52">صفحة الهبوط أسرع من تطبيق بلوحة تحكم وقاعدة بيانات. بعد جلسة الفهم أعطيك جدولاً زمنياً بمراحل واضحة.</p></details><details name="faq"><summary data-i18n="t53">كيف يتم الدفع؟</summary><p class="muted" data-i18n="t54">دفعة أولى 30% لبدء العمل، ثم نموذج أولي تراجعه، ويُسدَّد الباقي بعد اعتمادك النتيجة. نتفق على وسيلة الدفع قبل البدء.</p></details><details name="faq"><summary data-i18n="t55">ماذا بعد التسليم؟</summary><p class="muted" data-i18n="t56">أتولّى التعديلات الصغيرة وإصلاح الملاحظات في الفترة الأولى، ثم نتفق على ترتيب واضح للصيانة.</p></details><details name="faq"><summary data-i18n="t142">فكرتي غير واضحة بعد، من أين أبدأ؟</summary><p class="muted" data-i18n="t143">هذا طبيعي، وكثير من العملاء يبدؤون بجملة واحدة عن نشاطهم. نجلس معاً وأطرح الأسئلة الصحيحة حتى تتضح الصورة ونحدد ما يحتاجه مشروعك فعلاً، حتى لو قررت عدم المتابعة بعدها.</p></details><details name="faq"><summary data-i18n="t57">هل تعملين عن بُعد؟</summary><p class="muted" data-i18n="t58">نعم، مع عملاء من مختلف البلدان، عبر البريد أو واتساب أو مكالمات الفيديو.</p></details></div>
-      </div>
-    </section>
-
-    <div class="wave w-soft-dark" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 58 C220 108 460 6 720 44 C980 82 1220 14 1440 56 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 50 C220 100 460 -2 720 36 C980 74 1220 6 1440 48"/></svg></div>
-    <section class="section section--dark" id="contact">
-      <div class="wrap golden golden--form">
-        <div>
-          <h2 data-i18n="t100">لنناقش مشروعك</h2>
-          <p class="lead" data-i18n="t101">اكتب الفكرة ولو في جملتين، وأردّ عليك شخصياً خلال ساعتين.</p>
-          <ul class="contact-list">
-            <li><a href="https://wa.me/972599574129?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%B1%D9%8A%D8%AC%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9" target="_blank" rel="noopener noreferrer"><span data-i18n="t102">واتساب</span> <span dir="ltr">+972 59 957 4129</span></a></li>
-            <li><a href="mailto:areejoukal@gmail.com"><span data-i18n="t103">البريد</span> <span dir="ltr">areejoukal@gmail.com</span></a></li>
+          <ul class="hero__promises" role="list">
+            <li data-i18n="hero.promise1">عرض سعر مكتوب وواضح قبل أن نبدأ</li>
+            <li data-i18n="hero.promise2">نموذج أولي تراجعه وتوافق عليه قبل دفع المبلغ كاملاً</li>
+            <li data-i18n="hero.promise3">ردّ شخصي مني خلال ساعتين</li>
           </ul>
-          <ul class="social" dir="ltr" lang="en"><li><a href="https://github.com/areejoukal" target="_blank" rel="noopener noreferrer">GitHub</a></li><li><a href="https://www.linkedin.com/in/areejoukal" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://mostaql.com/u/areejoukal" target="_blank" rel="noopener noreferrer">Mostaql</a></li><li><a href="https://khamsat.com/user/areejoukal" target="_blank" rel="noopener noreferrer">Khamsat</a></li><li><a href="https://instagram.com/areejoukal" target="_blank" rel="noopener noreferrer">Instagram</a></li></ul>
+
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary"><span data-i18n="cta.freeQuote">ناقش مشروعك معي</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M19 12H5M11 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#development" class="btn btn--outline" data-i18n="cta.browseWork">شاهد أعمالي</a>
+            <a href="files/Areej-Oukal-CV.pdf" class="btn btn--outline btn--cv" download>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 19h16" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span data-i18n="cta.downloadCv">تنزيل السيرة الذاتية</span>
+            </a>
+          </div>
+
+          <div class="hero__quicklinks">
+            <a href="https://github.com/areejoukal" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/areejoukal" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://mostaql.com/u/areejoukal" target="_blank" rel="noopener noreferrer"
+              data-i18n="platforms.mostaql.name">مستقل</a>
+            <a href="https://khamsat.com/user/areejoukal" target="_blank" rel="noopener noreferrer" data-i18n="platforms.khamsat.name">خمسات</a>
+          </div>
+</div>
+
+        <div class="hero__visual">
+          <div class="portrait-card">
+            <div class="portrait-card__avatar">
+              <img src="images/profile1.webp" alt="أريج عوكل — مطوّرة Full Stack تطور تطبيقات ويب بـ Laravel وReact" loading="eager"
+                fetchpriority="high" decoding="async" width="120" height="120" data-i18n-attr="alt:hero.portraitAlt" />
+            </div>
+            <div class="portrait-card__body">
+              <p class="portrait-card__name" data-i18n="hero.card.name">أريج عوكل</p>
+              <p class="portrait-card__role" data-i18n="hero.card.role">مطوّرة Full Stack — Laravel وReact</p>
+
+              <div class="portrait-card__education">
+                <span class="portrait-card__edu-label" data-i18n="hero.edu.label">التعليم</span>
+                <p class="portrait-card__edu-school" data-i18n="hero.edu.university">الجامعة الإسلامية بغزة</p>
+                <p class="portrait-card__edu-major" data-i18n="hero.edu.major">بكالوريوس تكنولوجيا المعلومات — الوسائط المتعددة وتطوير الويب</p>
+                <span class="portrait-card__edu-gpa">
+                  <span data-i18n="hero.edu.gpaLabel">المعدل التراكمي</span>
+                  <strong>93.55%</strong>
+                </span>
+              </div>
+            </div>
+          </div>
         </div>
-        <form id="form" class="form" novalidate>
-          <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="field "><label for="name" data-i18n="t104">الاسم</label><input id="name" name="name" type="text" autocomplete="name" maxlength="80" required ><span class="error" id="name-error"></span></div>
-          <div class="field "><label for="email" data-i18n="t105">البريد الإلكتروني</label><input id="email" name="email" type="email" autocomplete="email" maxlength="120" dir="ltr" required ><span class="error" id="email-error"></span></div>
-          <div class="field field--wide"><label for="subject" data-i18n="t106">نوع المشروع</label><select id="subject" name="subject" required><option value="" data-i18n="t107">اختر</option><option value="landing" data-i18n="t59">صفحة هبوط</option><option value="website" data-i18n="t60">موقع ويب</option><option value="webapp" data-i18n="t61">تطبيق ويب / لوحة تحكم</option><option value="frontend" data-i18n="t62">واجهة أمامية</option><option value="backend" data-i18n="t63">نظام خلفي</option><option value="database" data-i18n="t64">قاعدة بيانات</option><option value="fix" data-i18n="t65">تطوير موقع قائم</option><option value="other" data-i18n="t66">مشروع آخر</option></select><span class="error" id="subject-error"></span></div>
-          <div class="field "><label for="budget" data-i18n="t108">الميزانية (اختياري)</label><input id="budget" name="budget" type="text" maxlength="60" ></div>
-          <div class="field "><label for="timeline" data-i18n="t109">المدة (اختياري)</label><input id="timeline" name="timeline" type="text" maxlength="60" ></div>
-          <div class="field field--wide"><label for="message" data-i18n="t110">تفاصيل المشروع</label><textarea id="message" name="message" rows="5" maxlength="1000" required ></textarea><span class="error" id="message-error"></span></div>
-          <button class="btn btn--primary field--wide" type="submit" id="submit" data-i18n="t111">أرسل الرسالة</button>
-          <p class="status field--wide" id="status" role="status"></p>
-        </form>
+      </div>
+
+    </section>
+
+    <!-- ==================== About ==================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--plain" data-i18n="about.eyebrow">01 — نبذة عني</span>
+          <h2 class="section__title" data-i18n-html="about.title">مطوّرة واحدة لمشروعك كاملاً، <em>دون تنسيق بين فرق</em></h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal reveal--right">
+            <p class="lead" data-i18n-html="about.lead">أنا <strong>أريج عوكل</strong>، مطوّرة <strong lang="en">Full Stack</strong> فلسطينية وخريجة تكنولوجيا المعلومات (الوسائط المتعددة وتطوير الويب) من الجامعة الإسلامية بغزة، بخبرة عملية تتجاوز 3 سنوات في تطوير تطبيقات الويب. أتولّى مشروعك من أول سطر في الواجهة الأمامية إلى آخر جدول في قاعدة البيانات.</p>
+            <p data-i18n-html="about.p2">أعمل بـ <span lang="en">React</span> و<span lang="en">JavaScript</span> لبناء واجهات سريعة وواضحة بالعربية والإنجليزية، وبـ <span lang="en">Laravel</span> و<span lang="en">PHP</span> لبناء الأنظمة الخلفية وواجهات <span lang="en">REST API</span>، مع قواعد بيانات <span lang="en">MySQL</span> منظمة تنمو مع مشروعك. النتيجة: منتج واحد متكامل، ومسؤولة واحدة تتحدث إليها مباشرة من الفكرة حتى الإطلاق والدعم.</p>
+
+            <div class="about__highlights">
+              <div class="highlight">
+                <span class="highlight__num">01</span>
+                <div class="highlight__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"
+                    fill="none">
+                    <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M3 9h18M9 21V9" stroke="currentColor" stroke-width="1.8" />
+                  </svg></div>
+                <h3 data-i18n="about.h1.title">واجهات أمامية بـ React</h3>
+                <p data-i18n="about.h1.desc">واجهات متجاوبة وسريعة بالعربية (RTL) والإنجليزية، سهلة الاستخدام على الجوال والحاسوب.</p>
+              </div>
+              <div class="highlight">
+                <span class="highlight__num">02</span>
+                <div class="highlight__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"
+                    fill="none">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="1.8" />
+                  </svg></div>
+                <h3 data-i18n="about.h2.title">أنظمة خلفية بـ Laravel</h3>
+                <p data-i18n="about.h2.desc">تسجيل دخول آمن، صلاحيات مستخدمين، لوحات تحكم، وواجهات REST API تربط كل شيء ببعضه.</p>
+              </div>
+              <div class="highlight">
+                <span class="highlight__num">03</span>
+                <div class="highlight__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"
+                    fill="none">
+                    <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg></div>
+                <h3 data-i18n="about.h3.title">قواعد بيانات MySQL</h3>
+                <p data-i18n="about.h3.desc">بنية بيانات مدروسة بجداول وعلاقات نظيفة، سريعة اليوم وقابلة للتوسّع غداً.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="curve curve--to-sand" aria-hidden="true"><svg viewBox="0 0 1440 72" preserveAspectRatio="none" focusable="false"><path d="M0 42 C240 78 480 4 720 34 C960 64 1200 10 1440 42 L1440 72 L0 72 Z" fill="currentColor"/></svg></div>
+
+    <!-- ==================== My Skills ==================== -->
+    <section class="section section--sand" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--plain" data-i18n="skills.eyebrow">02 — مهاراتي</span>
+          <h2 class="section__title" data-i18n-html="skills.title">مهاراتي — <em>تقنيات أبني بها مشروعك كاملًا</em></h2>
+          <p class="section__sub" data-i18n="skills.sub">هذه هي التقنيات التي أبني بها فعليًا: واجهة يراها عميلك، ونظام خلفي يدير عملك، وقاعدة بيانات تحفظ بياناتك بأمان.</p>
+        </header>
+
+        <div class="skills-grid stagger">
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.7" />
+                <path d="M3 9h18M9 21V9" stroke="currentColor" stroke-width="1.7" />
+              </svg></div>
+            <h3 lang="en" dir="ltr">Frontend</h3>
+            <p data-i18n="skills.frontend.desc">واجهات متجاوبة وسريعة بـ HTML5 وCSS3 وJavaScript وReact.js، بالعربية والإنجليزية وعلى كل أحجام الشاشات.</p>
+            <div class="tech-list" lang="en" dir="ltr"><span class="tech-tag">HTML5</span><span
+                class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span
+                class="tech-tag">React.js</span></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></div>
+            <h3 lang="en" dir="ltr">Backend</h3>
+            <p data-i18n="skills.backend.desc">أنظمة خلفية منظمة بـ PHP وLaravel، مع واجهات REST API آمنة تصل الواجهة بالبيانات دون تعقيد.</p>
+            <div class="tech-list" lang="en" dir="ltr"><span class="tech-tag">PHP</span><span
+                class="tech-tag">Laravel</span><span class="tech-tag">REST APIs</span></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <ellipse cx="12" cy="5.5" rx="8" ry="3" stroke="currentColor" stroke-width="1.7" />
+                <path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13" stroke="currentColor" stroke-width="1.7" />
+                <path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" stroke="currentColor" stroke-width="1.7" />
+              </svg></div>
+            <h3 lang="en" dir="ltr">Database</h3>
+            <p data-i18n="skills.database.desc">تصميم قواعد بيانات MySQL بعلاقات مدروسة واستعلامات سريعة، تبقى نظيفة كلما كبر مشروعك.</p>
+            <div class="tech-list" lang="en" dir="ltr"><span class="tech-tag">MySQL</span></div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="6" cy="6" r="2.5" stroke="currentColor" stroke-width="1.7" />
+                <circle cx="6" cy="18" r="2.5" stroke="currentColor" stroke-width="1.7" />
+                <circle cx="18" cy="8" r="2.5" stroke="currentColor" stroke-width="1.7" />
+                <path d="M6 8.5v7M18 10.5c0 4-6 3.5-9.5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg></div>
+            <h3 lang="en" dir="ltr">Tools</h3>
+            <p data-i18n="skills.tools.desc">إدارة إصدارات الكود بـ Git وGitHub، فتتابع تقدّم مشروعك خطوة بخطوة وبشفافية كاملة.</p>
+            <div class="tech-list" lang="en" dir="ltr"><span class="tech-tag">Git</span><span
+                class="tech-tag">GitHub</span></div>
+          </article>
+        </div>
+
+        <div class="soft-skills reveal">
+          <header class="soft-skills__head">
+            <h3 data-i18n-html="soft.title">مهارات العمل — <em>ما ستشعر به أثناء التعاون</em></h3>
+            <p data-i18n="soft.sub">التقنية وحدها لا تكفي. هذه عادات العمل التي تجعل مشروعك يمشي بهدوء من أول رسالة حتى التسليم.</p>
+          </header>
+          <ul class="soft-grid stagger" role="list">
+            <li class="soft-item"><strong data-i18n="soft.s1.title">حل المشكلات</strong>
+              <span data-i18n="soft.s1.desc">أحوّل المتطلبات المعقدة إلى خطوات صغيرة واضحة قابلة للتنفيذ والقياس.</span></li>
+            <li class="soft-item"><strong data-i18n="soft.s2.title">تواصل واضح</strong>
+              <span data-i18n="soft.s2.desc">أشرح الخيارات التقنية بلغة بسيطة، وأطلعك على التقدّم أولاً بأول دون أن تسأل.</span></li>
+            <li class="soft-item"><strong data-i18n="soft.s3.title">إدارة الوقت</strong>
+              <span data-i18n="soft.s3.desc">أقسّم المشروع إلى مراحل بمواعيد واقعية، فتعرف دائماً أين وصلنا وما التالي.</span></li>
+            <li class="soft-item"><strong data-i18n="soft.s4.title">تعلّم مستمر</strong>
+              <span data-i18n="soft.s4.desc">أتابع جديد أدوات تطوير الويب وأوظّفه في مشاريع حقيقية، لا في العروض فقط.</span></li>
+            <li class="soft-item"><strong data-i18n="soft.s5.title">عمل عن بُعد منظم</strong>
+              <span data-i18n="soft.s5.desc">تواصل موثّق وتسليمات مرحلية واضحة، أينما كان موقعك في العالم.</span></li>
+            <li class="soft-item"><strong data-i18n="soft.s6.title">انتباه للتفاصيل</strong>
+              <span data-i18n="soft.s6.desc">أراجع الواجهة والكود والأداء قبل التسليم، لتقليل المفاجآت بعد الإطلاق.</span></li>
+            <li class="soft-item"><strong data-i18n="soft.s7.title">تفكير في هدفك أولاً</strong>
+              <span data-i18n="soft.s7.desc">أبدأ من نتيجة المشروع التي تريدها، ثم أختار التقنية التي تخدمها لا العكس.</span></li>
+            <li class="soft-item"><strong data-i18n="soft.s8.title">التزام بالمواعيد</strong>
+              <span data-i18n="soft.s8.desc">ما نتفق عليه في عرض السعر من نطاق ومدة هو ما تستلمه، دون مفاجآت.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="curve curve--to-paper curve--flip" aria-hidden="true"><svg viewBox="0 0 1440 72" preserveAspectRatio="none" focusable="false"><path d="M0 42 C240 78 480 4 720 34 C960 64 1200 10 1440 42 L1440 72 L0 72 Z" fill="currentColor"/></svg></div>
+
+    <!-- ==================== Why Me ==================== -->
+    <section class="section" id="why">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--plain" data-i18n="why.eyebrow">03 — لماذا أنا؟</span>
+          <h2 class="section__title" data-i18n-html="why.title">أربعة أسباب تجعل بدء مشروعك معي <em>قراراً مطمئناً</em></h2>
+          <p class="section__sub" data-i18n="why.sub">كثير من المواقع تعمل، وقليل منها يخدم عملك فعلاً. هذا ما يميّز العمل مع مطوّرة Full Stack واحدة تتولّى كل شيء.</p>
+        </header>
+
+        <div class="why-grid stagger">
+          <article class="why-card"><span class="why-card__num">01</span>
+            <h3 data-i18n="why.c1.title">ترى نموذجاً أولياً قبل دفع المبلغ كاملاً</h3>
+            <p data-i18n="why.c1.desc">بعد الدفعة الأولى أعرض عليك نموذجًا أوليًا للواجهة أو النظام تراجعه ونعدّل عليه معًا، ولا تدفع المبلغ المتبقي إلا بعد أن تعتمد الاتجاه.</p>
+          </article>
+          <article class="why-card"><span class="why-card__num">02</span>
+            <h3 data-i18n="why.c2.title">تتحدث إلى من يبني مشروعك فعلاً</h3>
+            <p data-i18n="why.c2.desc">لا وسطاء ولا فريق مبيعات يعدك بما لا يعرف. أنا من يسمع فكرتك، وأنا من يطوّرها، وأنا من يدعمك بعد الإطلاق.</p>
+          </article>
+          <article class="why-card"><span class="why-card__num">03</span>
+            <h3 data-i18n="why.c3.title">واجهة وخلفية وقاعدة بيانات من شخص واحد</h3>
+            <p data-i18n="why.c3.desc">لن تبحث عن مطوّر واجهات وآخر للخلفية وثالث ينسّق بينهما. بصفتي مطوّرة Full Stack أبني الطبقات كلها متناسقة من اليوم الأول.</p>
+          </article>
+          <article class="why-card"><span class="why-card__num">04</span>
+            <h3 data-i18n="why.c4.title">أبني للنتيجة، لا للشكل فقط</h3>
+            <p data-i18n="why.c4.desc">التصميم الجميل بداية لا نهاية. كل قرار في الواجهة والكود هدفه أن يفهم الزائر عرضك بسرعة ويثق بك ويتواصل معك.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Development ==================== -->
+    <section class="section" id="development">
+      <div class="container">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <span class="eyebrow eyebrow--plain" data-i18n="dev.eyebrow">04 — أعمالي</span>
+            <h2 class="section__title" data-i18n-html="dev.title">مشاريع ويب <em>بنيتها من الصفر</em></h2>
+            <p class="section__sub" data-i18n="dev.sub">ثلاثة مشاريع حقيقية يمكنك زيارتها الآن: موقع مطعم عربي، ومنصة تقييم تكيفي، وتطبيق إدارة مهام Full Stack بلوحة تحكم.</p>
+          </div>
+          <div class="filters" role="group" aria-label="فلترة مشاريع تطوير الويب حسب النوع"
+            data-i18n-attr="aria-label:dev.filterAria">
+            <button type="button" class="filter active" data-filter="all" aria-pressed="true"
+              data-i18n="filters.all">كل المشاريع</button>
+            <button type="button" class="filter" data-filter="frontend" aria-pressed="false">Frontend</button>
+            <button type="button" class="filter" data-filter="fullstack" aria-pressed="false">Full Stack</button>
+          </div>
+        </header>
+
+        <div class="grid grid--dev stagger" id="dev-grid" aria-live="polite">
+
+          <!-- ===== لُقمة — مطعم عربي معاصر ===== -->
+          <article class="project project--dev" data-category="frontend">
+            <a class="project__thumb project__thumb--preview project__thumb--link" href="https://loqma-optimized-lqxe.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="زيارة موقع لُقمة، موقع مطعم عربي من أعمال أريج عوكل (يفتح في نافذة جديدة)">
+              <span class="project__num">01</span>
+              <img src="images/work-loqma.webp" alt="لُقمة — موقع مطعم عربي بواجهة أمامية تفاعلية من تطوير أريج عوكل، مطوّرة Full Stack" loading="lazy"
+                width="1600" height="989" class="project__preview-img" decoding="async" />
+              <div class="project__preview-overlay" aria-hidden="true"></div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta">
+                <span class="project__cat" data-i18n="dev.loqma.cat">واجهة أمامية — Frontend</span>
+                <span class="project__year">2026</span>
+              </div>
+              <h3 class="project__title"><a href="https://loqma-optimized-lqxe.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="dev.loqma.title">لُقمة — موقع مطعم عربي معاصر</a></h3>
+              <p class="project__desc" data-i18n="dev.loqma.desc">واجهة موقع مطعم عربي تفاعلية: قائمة طعام قابلة للبحث الفوري، وسلة لاختيار الأطباق، وقائمة مفضلة، بالعربية والإنجليزية مع وضع فاتح وداكن وتجربة متجاوبة على كل الشاشات.</p>
+              <ul class="project__tech" role="list" lang="en" dir="ltr">
+                <li>React</li>
+              </ul>
+
+              <!-- ✅ أزرار الإجراءات -->
+              <div class="project__actions">
+                <a href="https://loqma-optimized-lqxe.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="project__action project__action--demo" aria-label="زيارة موقع لُقمة، موقع مطعم عربي من أعمال أريج عوكل (يفتح في نافذة جديدة)">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span data-i18n="project.visit">زيارة الموقع الحي</span>
+                </a>
+                <a href="https://github.com/areejoukal/loqma" target="_blank" rel="noopener noreferrer"
+                  class="project__action project__action--github"
+                  aria-label="عرض كود المشروع على GitHub (يفتح في نافذة جديدة)"
+                  data-i18n-attr="aria-label:project.githubAria">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.78-1.34-1.78-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.24-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.24a11.5 11.5 0 0 1 6 0c2.29-1.56 3.3-1.24 3.3-1.24.66 1.66.24 2.88.12 3.18.77.85 1.24 1.92 1.24 3.24 0 4.63-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5z" />
+                  </svg>
+                  <span data-i18n="project.code">عرض الكود</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- ===== NEXT — منصة تقييم تكيفي ===== -->
+          <article class="project project--dev" data-category="frontend">
+            <a class="project__thumb project__thumb--preview project__thumb--link" href="https://next-app-iota-jade.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="زيارة منصة NEXT، منصة تقييم تكيفي عربية من أعمال أريج عوكل (يفتح في نافذة جديدة)">
+              <span class="project__num">02</span>
+              <img src="images/work-next.webp" alt="NEXT — منصة تقييم تكيفي عربية وتطبيق ويب تقدمي PWA من تطوير أريج عوكل" loading="lazy" width="1600" height="989" class="project__preview-img" decoding="async" />
+              <div class="project__preview-overlay" aria-hidden="true"></div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta">
+                <span class="project__cat" data-i18n="dev.next.cat">واجهة أمامية + تطبيق ويب تقدمي PWA</span>
+                <span class="project__year">2026</span>
+              </div>
+              <h3 class="project__title"><a href="https://next-app-iota-jade.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="dev.next.title">NEXT — منصة تقييم تكيفي بالعربية</a></h3>
+              <p class="project__desc" data-i18n="dev.next.desc">منصة عربية بالكامل باتجاه RTL بتقييم تكيفي يساعد المستخدم على فهم وضعه وتحديد خطوته التالية، تعمل كتطبيق ويب تقدمي (PWA)، بتجربة كاملة من البداية حتى لوحة التحكم.</p>
+              <ul class="project__tech" role="list" lang="en" dir="ltr">
+                <li>JavaScript</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>PWA</li>
+              </ul>
+
+              <!-- ✅ أزرار الإجراءات -->
+              <div class="project__actions">
+                <a href="https://next-app-iota-jade.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="project__action project__action--demo" aria-label="زيارة منصة NEXT، منصة تقييم تكيفي عربية من أعمال أريج عوكل (يفتح في نافذة جديدة)">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span data-i18n="project.visitPlatform">زيارة المنصة الحية</span>
+                </a>
+                <a href="https://github.com/areejoukal/NextProject" target="_blank" rel="noopener noreferrer"
+                  class="project__action project__action--github"
+                  aria-label="عرض كود المشروع على GitHub (يفتح في نافذة جديدة)"
+                  data-i18n-attr="aria-label:project.githubAria">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.78-1.34-1.78-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.24-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.24a11.5 11.5 0 0 1 6 0c2.29-1.56 3.3-1.24 3.3-1.24.66 1.66.24 2.88.12 3.18.77.85 1.24 1.92 1.24 3.24 0 4.63-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5z" />
+                  </svg>
+                  <span data-i18n="project.code">عرض الكود</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== محور — Task Manager ===== -->
+          <article class="project project--dev" data-category="fullstack">
+            <a class="project__thumb project__thumb--preview project__thumb--link" href="https://taskmanager200.netlify.app/#/dashboard" target="_blank" rel="noopener noreferrer" aria-label="تجربة تطبيق محور، تطبيق إدارة مهام Full Stack من أعمال أريج عوكل (يفتح في نافذة جديدة)">
+              <span class="project__num">03</span>
+
+              <img src="images/work-mihwar.webp" alt="محور — تطبيق إدارة مهام Full Stack بلوحة تحكم من تطوير أريج عوكل بـ Laravel وReact" loading="lazy" width="1600" height="989" class="project__preview-img" decoding="async" />
+              <div class="project__preview-overlay" aria-hidden="true"></div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta">
+                <span class="project__cat" data-i18n="dev.mihwar.cat">Full Stack — واجهة ونظام خلفي</span>
+                <span class="project__year">2026</span>
+              </div>
+              <h3 class="project__title"><a href="https://taskmanager200.netlify.app/#/dashboard" target="_blank" rel="noopener noreferrer" data-i18n="dev.mihwar.title">محور — تطبيق إدارة مهام بلوحة تحكم</a></h3>
+              <p class="project__desc" data-i18n="dev.mihwar.desc">تطبيق إدارة مهام Full Stack بواجهة عربية أنيقة ونظام خلفي متكامل: تسجيل دخول آمن، تنظيم المهام وتتبّع التقدّم، ولوحة تحكم تفاعلية تعطي المستخدم صورة واضحة عن يومه وأهدافه.</p>
+              <ul class="project__tech" role="list" lang="en" dir="ltr">
+                <li>Laravel</li>
+                <li>MySQL</li>
+                <li>REST API</li>
+                <li>JavaScript</li>
+                <li>React</li>
+              </ul>
+
+              <!-- ✅ أزرار الإجراءات — مع قائمة الكود (Full Stack) -->
+              <div class="project__actions">
+                <a href="https://taskmanager200.netlify.app/#/dashboard" target="_blank" rel="noopener noreferrer"
+                  class="project__action project__action--demo" aria-label="تجربة تطبيق محور، تطبيق إدارة مهام Full Stack من أعمال أريج عوكل (يفتح في نافذة جديدة)">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span data-i18n="project.visitApp">تجربة التطبيق</span>
+                </a>
+
+                <!-- زر الكود مع قائمة منسدلة -->
+                <div class="project__code-menu">
+                  <button type="button" class="project__action project__action--github project__action--has-menu"
+                    aria-haspopup="true" aria-expanded="false" aria-controls="mihwar-code-menu"
+                    data-i18n-attr="aria-label:project.codeMenuAria">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path
+                        d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.78-1.34-1.78-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.24-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.24a11.5 11.5 0 0 1 6 0c2.29-1.56 3.3-1.24 3.3-1.24.66 1.66.24 2.88.12 3.18.77.85 1.24 1.92 1.24 3.24 0 4.63-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5z" />
+                    </svg>
+                    <span data-i18n="project.code">عرض الكود</span>
+                    <svg class="project__action-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                      aria-hidden="true">
+                      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    </svg>
+                  </button>
+
+                  <ul class="project__code-list" id="mihwar-code-menu" role="menu" hidden>
+                    <li role="none">
+                      <a href="https://github.com/areejoukal/task-manager-frontend" target="_blank"
+                        rel="noopener noreferrer" role="menuitem" class="project__code-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                          <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.8" />
+                          <path d="M3 9h18M9 21V9" stroke="currentColor" stroke-width="1.8" />
+                        </svg>
+                        <span class="project__code-item-text">
+                          <strong data-i18n="project.frontend">كود الواجهة الأمامية</strong>
+
+                        </span>
+                      </a>
+                    </li>
+                    <li role="none">
+                      <a href="https://github.com/areejoukal/task-manager-api" target="_blank" rel="noopener noreferrer"
+                        role="menuitem" class="project__code-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                          <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                          <path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="1.8" />
+                        </svg>
+                        <span class="project__code-item-text">
+                          <strong data-i18n="project.backend">كود النظام الخلفي</strong>
+
+                        </span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+
+
+        </div>
+
+        <div class="section-cta reveal">
+          <p data-i18n="dev.cta.text">تريد مشروعاً بهذا المستوى لعملك؟ لنبنِه معاً.</p>
+          <a href="#contact" class="btn btn--outline"><span data-i18n="cta.startProject">ابدأ مشروعك الآن</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M19 12H5M11 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="curve curve--to-sand curve--flip" aria-hidden="true"><svg viewBox="0 0 1440 72" preserveAspectRatio="none" focusable="false"><path d="M0 42 C240 78 480 4 720 34 C960 64 1200 10 1440 42 L1440 72 L0 72 Z" fill="currentColor"/></svg></div>
+
+    <!-- ==================== Services ==================== -->
+    <section class="section section--sand" id="services">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--plain" data-i18n="services.eyebrow">05 — الخدمات</span>
+          <h2 class="section__title" data-i18n-html="services.title">خدمات تطوير ويب <em>تغطي مشروعك كاملاً</em></h2>
+          <p class="section__sub" data-i18n="services.sub">سواء احتجت تطبيق ويب متكاملاً، أو واجهة أمامية فقط، أو نظاماً خلفياً وقاعدة بيانات، ستجد هنا ما يناسب مرحلتك الحالية.</p>
+        </header>
+
+        <div class="services stagger">
+          <article class="service">
+            <div class="service__header"><span class="service__num">01</span>
+              <div class="service__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg></div>
+            </div>
+            <h3 data-i18n="services.s3.title">تطوير تطبيقات ومواقع الويب</h3>
+            <p class="service__pain" data-i18n="services.s3.pain">تحتاج موقعاً أو تطبيق ويب متكاملاً من الصفر، أو موقعك الحالي بطيء ولا يجلب عملاء؟</p>
+            <p class="service__desc" data-i18n="services.s3.desc">بصفتي مطوّرة Full Stack أبني مشروعك كاملاً: واجهة أمامية واضحة، ونظام خلفي بـ Laravel، وقاعدة بيانات MySQL، في منتج واحد سريع وآمن ومتجاوب، جاهز للنمو مع عملك.</p>
+            <ul class="service__list" role="list" lang="en" dir="ltr">
+              <li>Web Development</li>
+              <li>Frontend Development</li>
+              <li>Backend Development</li>
+              <li>Database Design</li>
+            </ul>
+            <a href="#contact" class="service__cta" data-service="website"><span data-i18n="services.s3.cta">ناقش تطوير تطبيق ويب معي</span><svg
+                width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></a>
+          </article>
+
+          <article class="service">
+            <div class="service__header"><span class="service__num">02</span>
+              <div class="service__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M3 9h18M9 21V9" stroke="currentColor" stroke-width="1.7" />
+                </svg></div>
+            </div>
+            <h3 data-i18n="services.s1.title">تطوير الواجهات الأمامية</h3>
+            <p class="service__pain" data-i18n="services.s1.pain">لديك فكرة أو تصميم جاهز وتحتاج واجهة أمامية سريعة يفهمها عميلك من أول نظرة؟</p>
+            <p class="service__desc" data-i18n="services.s1.desc">أطوّر واجهات أمامية متجاوبة بـ React وJavaScript وHTML5 وCSS3، بالعربية والإنجليزية، سريعة التحميل وسهلة الاستخدام على الجوال والحاسوب، وتشمل صفحات الهبوط التي تحوّل الزائر إلى عميل.</p>
+            <ul class="service__list" role="list" lang="en" dir="ltr">
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>Responsive UI</li>
+              <li>RTL Interfaces</li>
+            </ul>
+            <a href="#contact" class="service__cta" data-service="frontend"><span data-i18n="services.s1.cta">ناقش تطوير واجهة أمامية معي</span><svg
+                width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></a>
+          </article>
+
+          <article class="service">
+            <div class="service__header"><span class="service__num">03</span>
+              <div class="service__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="4" width="18" height="7" rx="2" stroke="currentColor" stroke-width="1.7" />
+                  <rect x="3" y="13" width="18" height="7" rx="2" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M7 7.5h.01M7 16.5h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+                </svg></div>
+            </div>
+            <h3 data-i18n="services.s2.title">تطوير الأنظمة الخلفية</h3>
+            <p class="service__pain" data-i18n="services.s2.pain">واجهتك جاهزة وتحتاج من يبني ما وراءها: حسابات مستخدمين وبيانات ومنطق عمل؟</p>
+            <p class="service__desc" data-i18n="services.s2.desc">أطوّر أنظمة خلفية بـ Laravel وPHP تشمل تسجيل دخول آمناً وصلاحيات مستخدمين ولوحات تحكم، وواجهات REST API تربط موقعك أو تطبيقك بالبيانات والخدمات الخارجية بثقة.</p>
+            <ul class="service__list" role="list" lang="en" dir="ltr">
+              <li>Laravel</li>
+              <li>PHP</li>
+              <li>REST APIs</li>
+              <li>Authentication</li>
+            </ul>
+            <a href="#contact" class="service__cta" data-service="backend"><span data-i18n="services.s2.cta">ناقش تطوير نظام خلفي معي</span><svg
+                width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></a>
+          </article>
+
+          <article class="service">
+            <div class="service__header"><span class="service__num">04</span>
+              <div class="service__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <ellipse cx="12" cy="5.5" rx="8" ry="3" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" stroke="currentColor" stroke-width="1.7" />
+                </svg></div>
+            </div>
+            <h3 data-i18n="services.s4.title">تصميم قواعد البيانات</h3>
+            <p class="service__pain" data-i18n="services.s4.pain">بيانات مشروعك متناثرة وتحتاج بنية منظمة تنمو معك دون فوضى أو بطء؟</p>
+            <p class="service__desc" data-i18n="services.s4.desc">أصمّم قواعد بيانات MySQL بجداول وعلاقات مدروسة واستعلامات سريعة، مع بنية نظيفة يسهل توسيعها وصيانتها كلما زاد عدد مستخدميك وبياناتك.</p>
+            <ul class="service__list" role="list" lang="en" dir="ltr">
+              <li>MySQL</li>
+              <li>Schema Design</li>
+              <li>Relationships</li>
+              <li>Queries</li>
+            </ul>
+            <a href="#contact" class="service__cta" data-service="database"><span data-i18n="services.s4.cta">ناقش تصميم قاعدة بيانات معي</span><svg
+                width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="curve curve--to-paper" aria-hidden="true"><svg viewBox="0 0 1440 72" preserveAspectRatio="none" focusable="false"><path d="M0 42 C240 78 480 4 720 34 C960 64 1200 10 1440 42 L1440 72 L0 72 Z" fill="currentColor"/></svg></div>
+
+    <!-- ==================== Freelance Platforms ==================== -->
+    <section class="section" id="platforms">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--plain" data-i18n="platforms.eyebrow">06 — منصات العمل الحر</span>
+          <h2 class="section__title" data-i18n-html="platforms.title">تفضّل التعاقد عبر <em>منصة عمل حر موثوقة؟</em></h2>
+          <p class="section__sub" data-i18n="platforms.sub">ستجدني أيضاً على مستقل وخمسات، حيث يتم الاتفاق على نطاق العمل والدفع داخل المنصة بشفافية كاملة.</p>
+        </header>
+
+        <div class="platforms-grid stagger">
+          <article class="platform-card">
+            <div class="platform-card__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="7" width="18" height="13" rx="3" stroke="currentColor" stroke-width="1.7" />
+                <path d="M9 7V5a3 3 0 0 1 6 0v2M3 13h18" stroke="currentColor" stroke-width="1.7" />
+              </svg></div>
+            <h3 data-i18n="platforms.mostaql.name">مستقل</h3>
+            <p data-i18n="platforms.mostaql.desc">ملفي على مستقل لطلب مشاريع تطوير تطبيقات الويب والأنظمة ولوحات التحكم، مع اتفاق واضح على النطاق والمدة داخل المنصة.</p>
+            <a href="https://mostaql.com/u/areejoukal" target="_blank" rel="noopener noreferrer"
+              class="btn btn--outline platform-card__cta"><span data-i18n="platforms.mostaql.cta">زيارة ملف أريج عوكل على مستقل</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg></a>
+          </article>
+
+          <article class="platform-card">
+            <div class="platform-card__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M4 10l1.5-5h13L20 10M4 10h16M4 10v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9" stroke="currentColor"
+                  stroke-width="1.7" stroke-linejoin="round" />
+                <path d="M9.5 20v-5h5v5" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              </svg></div>
+            <h3 data-i18n="platforms.khamsat.name">خمسات</h3>
+            <p data-i18n="platforms.khamsat.desc">خدمات محددة النطاق على خمسات تطلبها مباشرة، مثل تطوير صفحات الهبوط وتطبيقات الويب.</p>
+            <a href="https://khamsat.com/user/areejoukal" target="_blank" rel="noopener noreferrer" class="btn btn--outline platform-card__cta"><span
+                data-i18n="platforms.khamsat.cta">زيارة ملف أريج عوكل على خمسات</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="curve curve--to-sand curve--flip" aria-hidden="true"><svg viewBox="0 0 1440 72" preserveAspectRatio="none" focusable="false"><path d="M0 42 C240 78 480 4 720 34 C960 64 1200 10 1440 42 L1440 72 L0 72 Z" fill="currentColor"/></svg></div>
+
+    <!-- ==================== Process ==================== -->
+    <section class="section section--sand" id="process-contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--plain" data-i18n="process.eyebrow">07 — طريقة العمل</span>
+          <h2 class="section__title" data-i18n-html="process.title">من أول رسالة إلى الإطلاق، <em>خطوات واضحة</em></h2>
+          <p class="section__sub" data-i18n="process.sub">لا غموض ولا انتظار طويل. هكذا يمشي مشروعك معي من الفكرة حتى التسليم والدعم.</p>
+        </header>
+
+        <div class="process reveal">
+          <ol class="process__steps stagger">
+            <li class="process__step"><span class="process__step-num">01</span>
+              <div class="process__step-body">
+                <h3 data-i18n="process.s1.title">ترسل فكرة مشروعك</h3>
+                <p data-i18n="process.s1.desc">بضعة أسطر عن الفكرة والجمهور المستهدف والميزانية التقريبية إن وجدت، عبر النموذج أو واتساب.</p>
+              </div>
+            </li>
+            <li class="process__step"><span class="process__step-num">02</span>
+              <div class="process__step-body">
+                <h3 data-i18n="process.s2.title">أردّ عليك خلال ساعتين</h3>
+                <p data-i18n="process.s2.desc">بسؤال توضيحي أو موعد لجلسة قصيرة نفهم فيها احتياجك ونحدد الاتجاه الصحيح.</p>
+              </div>
+            </li>
+            <li class="process__step"><span class="process__step-num">03</span>
+              <div class="process__step-body">
+                <h3 data-i18n="process.s3.title">تستلم عرض سعر مكتوباً</h3>
+                <p data-i18n="process.s3.desc">نطاق العمل والسعر والمدة والمخرجات بوضوح كامل، ودون أي التزام منك بالقبول.</p>
+              </div>
+            </li>
+            <li class="process__step"><span class="process__step-num">04</span>
+              <div class="process__step-body">
+                <h3 data-i18n="process.s4.title">نبني ونراجع معاً</h3>
+                <p data-i18n="process.s4.desc">نموذج أولي تراجعه أولاً، ثم تطوير مرحلي مع تحديثات منتظمة حتى الإطلاق والدعم.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <div class="curve curve--to-paper" aria-hidden="true"><svg viewBox="0 0 1440 72" preserveAspectRatio="none" focusable="false"><path d="M0 42 C240 78 480 4 720 34 C960 64 1200 10 1440 42 L1440 72 L0 72 Z" fill="currentColor"/></svg></div>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--plain" data-i18n="faq.eyebrow">08 — الأسئلة الشائعة</span>
+          <h2 class="section__title" data-i18n-html="faq.title">أسئلة يسألها العملاء <em>قبل أن نبدأ</em></h2>
+          <p class="section__sub" data-i18n="faq.sub">جمعت لك هنا أكثر ما يصلني من أسئلة حول التكلفة والمدة والدفع. وإن لم تجد جوابك، اسألني مباشرة وسأرد خلال ساعتين.</p>
+        </header>
+
+        <div class="faq-list stagger">
+          <details class="faq-item">
+            <summary data-i18n="faq.q1">كم تكلفة تطوير موقع أو تطبيق ويب؟</summary>
+            <p data-i18n="faq.a1">تعتمد التكلفة على حجم المشروع وعدد الصفحات والميزات المطلوبة، مثل لوحات التحكم أو حسابات المستخدمين. بعد أن أفهم فكرتك أرسل لك عرض سعر مكتوباً ومجانياً دون التزام، وإن لم يناسبك يبقى العرض والخطة بين يديك.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">كم يستغرق تطوير المشروع وتسليمه؟</summary>
+            <p data-i18n="faq.a2">صفحة الهبوط أسرع من تطبيق ويب متكامل بلوحة تحكم وقاعدة بيانات. بعد جلسة الفهم أعطيك جدولاً زمنياً واقعياً بمراحل واضحة، دون وعود لا أستطيع الوفاء بها.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">فكرتي غير واضحة بعد، من أين أبدأ؟</summary>
+            <p data-i18n="faq.a3">هذا طبيعي، وكثير من العملاء يبدؤون بجملة واحدة عن نشاطهم. نجلس معاً وأطرح الأسئلة الصحيحة حتى تتضح الصورة ونحدد ما يحتاجه مشروعك فعلاً، حتى لو قررت عدم المتابعة بعدها.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q4">ماذا بعد تسليم المشروع؟ من يصلح الأعطال؟</summary>
+            <p data-i18n="faq.a4">خلال الفترة الأولى بعد الإطلاق أتولّى التعديلات الصغيرة وإصلاح أي ملاحظات بنفسي. وبعدها نتفق على ترتيب واضح للدعم والصيانة، شهرياً أو عند الحاجة، بحسب طبيعة مشروعك.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q5">هل تعملين مع عملاء خارج فلسطين؟</summary>
+            <p data-i18n="faq.a5">نعم، أعمل عن بُعد مع عملاء من مختلف البلدان العربية وحول العالم. التواصل عبر البريد الإلكتروني أو واتساب أو مكالمات الفيديو، بحسب ما يناسبك وتوقيتك.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q6">كيف تتم عملية الدفع؟</summary>
+            <p data-i18n="faq.a6">تُدفع دفعة أولى قدرها 30% لبدء العمل، وبعدها أعرض عليك نموذجًا أوليًا تراجعه ونعدّل عليه معًا، ويُسدَّد المبلغ المتبقي بعد اعتمادك الاتجاه ومراجعتك النتيجة النهائية وموافقتك عليها. ونتفق على وسيلة الدفع المناسبة لك قبل أن نبدأ.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <div class="curve curve--to-sand curve--flip" aria-hidden="true"><svg viewBox="0 0 1440 72" preserveAspectRatio="none" focusable="false"><path d="M0 42 C240 78 480 4 720 34 C960 64 1200 10 1440 42 L1440 72 L0 72 Z" fill="currentColor"/></svg></div>
+
+    <!-- ==================== Contact ==================== -->
+    <section class="section section--sand" id="contact">
+      <div class="container">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <span class="eyebrow eyebrow--plain" data-i18n="contact.eyebrow">09 — تواصل معي</span>
+            <h2 class="section__title" data-i18n-html="contact.title">لديك مشروع ويب؟ <em>لنناقشه معًا</em></h2>
+            <p class="section__sub" data-i18n="contact.sub">أرسل فكرة مشروعك ولو في جملتين، وسأرد عليك بأسئلة توضيحية وعرض سعر مبدئي، شخصيًا خلال ساعتين.</p>
+          </div>
+          <div class="contact-status"><span class="contact-status__dot"></span><span data-i18n="contact.available">أرد على رسالتك خلال ساعتين</span></div>
+        </header>
+
+        <div class="contact">
+          <aside class="contact__info reveal reveal--right">
+            <a href="mailto:areejoukal@gmail.com" class="info-card">
+              <span class="info-card__num">01</span>
+              <span class="info-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+                  fill="none">
+                  <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg></span>
+              <span class="info-card__body"><strong data-i18n="contact.email">البريد الإلكتروني</strong><span
+                  class="info-card__value ltr">areejoukal@gmail.com</span></span>
+            </a>
+            <a href="https://wa.me/972599574129" target="_blank" rel="noopener noreferrer" class="info-card">
+              <span class="info-card__num">02</span>
+              <span class="info-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+                  fill="none">
+                  <path
+                    d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"
+                    stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg></span>
+              <span class="info-card__body"><strong data-i18n="contact.whatsapp">واتساب</strong><span
+                  class="info-card__value ltr">+972 59 957 4129</span></span>
+            </a>
+            <div class="info-card">
+              <span class="info-card__num">03</span>
+              <span class="info-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+                  fill="none">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.7" />
+                  <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.7" />
+                </svg></span>
+              <span class="info-card__body"><strong data-i18n="contact.location">الموقع</strong><span
+                  class="info-card__value" data-i18n="contact.locationValue">فلسطين — أعمل عن بُعد مع عملاء حول العالم</span></span>
+            </div>
+
+            <a href="files/Areej-Oukal-CV.pdf" class="info-card" download>
+              <span class="info-card__num">04</span>
+              <span class="info-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+                  fill="none">
+                  <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 19h16" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg></span>
+              <span class="info-card__body"><strong data-i18n="contact.cv">السيرة الذاتية</strong><span
+                  class="info-card__value" data-i18n="cta.downloadCv">تنزيل السيرة الذاتية</span></span>
+            </a>
+
+            <div class="contact__social">
+              <a href="https://www.linkedin.com/in/areejoukal" target="_blank" rel="noopener noreferrer">LinkedIn<span
+                  class="sr-only" data-i18n="newWindow"> (يفتح في نافذة جديدة)</span></a>
+              <a href="https://github.com/areejoukal" target="_blank" rel="noopener noreferrer">GitHub<span
+                  class="sr-only" data-i18n="newWindow"> (يفتح في نافذة جديدة)</span></a>
+              <a href="https://mostaql.com/u/areejoukal" target="_blank" rel="noopener noreferrer"><span
+                  data-i18n="platforms.mostaql.name">مستقل</span><span class="sr-only"
+                  data-i18n="newWindow"> (يفتح في نافذة جديدة)</span></a>
+              <a href="https://khamsat.com/user/areejoukal" target="_blank" rel="noopener noreferrer" data-i18n="platforms.khamsat.name">خمسات</a>
+            </div>
+
+            <div class="contact__promise">
+              <span class="contact__promise-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"
+                  fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg></span>
+              <span data-i18n-html="contact.promise">ردّ شخصي مني — <strong>خلال ساعتين</strong></span>
+            </div>
+          </aside>
+
+          <form class="form reveal reveal--left" id="contact-form" novalidate>
+            <div class="form__honeypot" aria-hidden="true">
+              <label for="botcheck">اتركه فارغاً</label>
+              <input type="text" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form__row">
+              <div class="form__group">
+                <label for="name" data-i18n="form.name">اسمك</label>
+                <input type="text" id="name" name="name" maxlength="80" autocomplete="name" placeholder="مثال: محمد أحمد"
+                  required aria-describedby="err-name" data-i18n-attr="placeholder:form.namePlaceholder" />
+                <span class="form__error" id="err-name" data-error="name"></span>
+              </div>
+              <div class="form__group">
+                <label for="email" data-i18n="form.email">بريدك الإلكتروني</label>
+                <input type="email" id="email" name="email" dir="ltr" maxlength="120" autocomplete="email"
+                  placeholder="you@gmail.com" required aria-describedby="err-email" />
+                <span class="form__error" id="err-email" data-error="email"></span>
+              </div>
+            </div>
+
+            <div class="form__group">
+              <label for="subject" data-i18n="form.subject">نوع المشروع</label>
+              <select id="subject" name="subject" required aria-describedby="err-subject">
+                <option value="" disabled selected data-i18n="form.type.placeholder">اختر نوع المشروع الذي تحتاجه</option>
+                <option value="landing" data-i18n="form.type.landing">صفحة هبوط</option>
+                <option value="website" data-i18n="form.type.website">موقع ويب</option>
+                <option value="webapp" data-i18n="form.type.webapp">تطبيق ويب / لوحة تحكم</option>
+                <option value="frontend" data-i18n="form.type.frontend">تطوير واجهة أمامية</option>
+                <option value="backend" data-i18n="form.type.backend">تطوير نظام خلفي</option>
+                <option value="database" data-i18n="form.type.database">تصميم قاعدة بيانات</option>
+                <option value="fix" data-i18n="form.type.fix">إصلاح أو تطوير موقع قائم</option>
+                <option value="other" data-i18n="form.type.other">مشروع آخر</option>
+              </select>
+              <span class="form__error" id="err-subject" data-error="subject"></span>
+            </div>
+
+            <div class="form__row">
+              <div class="form__group">
+                <label for="budget" data-i18n="form.budget">الميزانية التقريبية (اختياري)</label>
+                <input type="text" id="budget" name="budget" maxlength="60"
+                  placeholder="مثال: 500 دولار" data-i18n-attr="placeholder:form.budgetPlaceholder" />
+              </div>
+              <div class="form__group">
+                <label for="timeline" data-i18n="form.timeline">المدة المرغوبة (اختياري)</label>
+                <input type="text" id="timeline" name="timeline" maxlength="60"
+                  placeholder="مثال: خلال شهر واحد" data-i18n-attr="placeholder:form.timelinePlaceholder" />
+              </div>
+            </div>
+
+            <div class="form__group">
+              <label for="message" data-i18n="form.message">تفاصيل مشروعك</label>
+              <textarea id="message" name="message" rows="5" maxlength="1000"
+                placeholder="اكتب فكرة المشروع، والجمهور المستهدف، وأهم الميزات التي تحتاجها، والموعد الذي تتمنى الإطلاق فيه..." required
+                aria-describedby="err-message" data-i18n-attr="placeholder:form.messagePlaceholder"></textarea>
+              <span class="form__error" id="err-message" data-error="message"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" id="submit-btn"><span data-i18n="form.submit">أرسل رسالتك</span></button>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
       </div>
     </section>
   </main>
-  <div class="wave w-dark-footer" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none" focusable="false"><path class="wave__fill" d="M0 40 C240 -6 480 92 720 54 C960 16 1200 96 1440 42 L1440 96 L0 96 Z"/><path class="wave__line" d="M0 32 C240 -14 480 84 720 46 C960 8 1200 88 1440 34"/></svg></div>
 
+    <div class="curve curve--to-footer" aria-hidden="true"><svg viewBox="0 0 1440 72" preserveAspectRatio="none" focusable="false"><path d="M0 42 C240 78 480 4 720 34 C960 64 1200 10 1440 42 L1440 72 L0 72 Z" fill="currentColor"/></svg></div>
+
+  <!-- ==================== Footer ==================== -->
   <footer class="footer">
-    <div class="wrap footer__row"><span class="motif" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span class="brand"><span class="brand__text"><span class="brand__name" data-i18n="t112">أريج عوكل</span><span class="brand__role" dir="ltr">FULL STACK DEVELOPER</span></span></span>
-      <span dir="ltr">© 2026 Areej Oukal</span>
-      <a href="#main" data-i18n="t113">العودة للأعلى</a>
+    <div class="footer__decor" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="container">
+
+      <div class="footer__grid reveal">
+        <div class="footer__col footer__col--brand">
+          <a href="#home" class="footer__brand">
+            <div><strong data-i18n="brand.name">أريج عوكل</strong><small data-i18n="brand.role">مطوّرة Full Stack</small></div>
+          </a>
+          <p class="footer__about" data-i18n="footer.about">أريج عوكل، مطوّرة Full Stack أطوّر تطبيقات ويب ولوحات تحكم وصفحات هبوط بـ Laravel وReact، من الواجهة الأمامية إلى قاعدة البيانات، لعملاء حول العالم.</p>
+          <div class="footer__status"><span class="footer__status-dot"></span><span data-i18n="contact.available">أرد على رسالتك خلال ساعتين</span></div>
+          <div class="footer__trust">
+            <span data-i18n="footer.trust1">✓ عرض سعر مكتوب قبل البدء</span>
+            <span data-i18n="footer.trust2">✓ نموذج أولي قبل دفع المبلغ كاملاً</span>
+            <span data-i18n="footer.trust3">✓ دعم ومتابعة بعد الإطلاق</span>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-label="روابط الموقع" data-i18n-attr="aria-label:footer.navTitle">
+          <h3 class="footer__title" data-i18n="footer.navTitle">روابط الموقع</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#home" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="#about" data-i18n="nav.about">نبذة عني</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">مهاراتي</a></li>
+            <li><a href="#why" data-i18n="nav.why">لماذا أنا</a></li>
+            <li><a href="#development" data-i18n="nav.dev">أعمالي</a></li>
+            <li><a href="#services" data-i18n="nav.services">الخدمات</a></li>
+            <li><a href="#platforms" data-i18n="nav.platforms">منصات العمل الحر</a></li>
+            <li><a href="#faq" data-i18n="footer.faqLink">الأسئلة الشائعة</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">تواصل</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h3 class="footer__title" data-i18n="footer.servicesTitle">خدمات تطوير الويب</h3>
+          <ul class="footer__services" role="list">
+            <li><a href="#services"><span class="footer__service-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg></span><span data-i18n="services.s3.title">تطوير تطبيقات ومواقع الويب</span></a></li>
+            <li><a href="#services"><span class="footer__service-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.7" /><path d="M3 9h18M9 21V9" stroke="currentColor" stroke-width="1.7" /></svg></span><span data-i18n="services.s1.title">تطوير الواجهات الأمامية</span></a></li>
+            <li><a href="#services"><span class="footer__service-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="7" rx="2" stroke="currentColor" stroke-width="1.7" /><rect x="3" y="13" width="18" height="7" rx="2" stroke="currentColor" stroke-width="1.7" /></svg></span><span data-i18n="services.s2.title">تطوير الأنظمة الخلفية</span></a></li>
+            <li><a href="#services"><span class="footer__service-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="5.5" rx="8" ry="3" stroke="currentColor" stroke-width="1.7" /><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13" stroke="currentColor" stroke-width="1.7" /></svg></span><span data-i18n="services.s4.title">تصميم قواعد البيانات</span></a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title" data-i18n="footer.contactTitle">تواصل معي</h3>
+          <ul class="footer__contact" role="list">
+            <li><span class="footer__contact-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24"
+                  fill="none">
+                  <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg></span><a href="mailto:areejoukal@gmail.com" class="ltr">areejoukal@gmail.com</a></li>
+            <li><span class="footer__contact-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24"
+                  fill="none">
+                  <path
+                    d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"
+                    stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg></span><a href="tel:+972599574129" class="ltr">+972 59 957 4129</a></li>
+            <li><span class="footer__contact-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24"
+                  fill="none">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.7" />
+                  <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.7" />
+                </svg></span><span data-i18n="contact.locationValue">فلسطين — أعمل عن بُعد مع عملاء حول العالم</span></li>
+          </ul>
+
+          <div class="footer__social">
+            <a href="https://www.linkedin.com/in/areejoukal" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn (يفتح في نافذة جديدة)" title="LinkedIn"><svg width="16" height="16"
+                viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8h4.56v14H.22V8zm7.46 0h4.37v1.92h.06c.61-1.16 2.1-2.38 4.32-2.38 4.62 0 5.47 3.04 5.47 6.99V22h-4.56v-6.55c0-1.56-.03-3.56-2.17-3.56-2.17 0-2.5 1.69-2.5 3.44V22H7.68V8z" />
+              </svg></a>
+            <a href="https://github.com/areejoukal" target="_blank" rel="noopener noreferrer"
+              aria-label="GitHub (يفتح في نافذة جديدة)" title="GitHub"><svg width="16" height="16" viewBox="0 0 24 24"
+                fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.78-1.34-1.78-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.24-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.24a11.5 11.5 0 0 1 6 0c2.29-1.56 3.3-1.24 3.3-1.24.66 1.66.24 2.88.12 3.18.77.85 1.24 1.92 1.24 3.24 0 4.63-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5z" />
+              </svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy" data-i18n="footer.copyright">© 2026 أريج عوكل — مطوّرة Full Stack. جميع الحقوق محفوظة.</p>
+      </div>
     </div>
   </footer>
+
+  <a href="https://wa.me/972599574129" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+    aria-label="تواصل مع أريج عوكل عبر واتساب (يفتح في نافذة جديدة)" data-i18n-attr="aria-label:whatsapp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+      <path
+        d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.495-8.411zM12.05 21.785h-.004c-1.8 0-3.564-.485-5.105-1.397l-.365-.217-3.79.988.998-3.732-.237-.38c-.994-1.585-1.52-3.42-1.52-5.302.002-5.485 4.466-9.947 9.964-9.947 2.66 0 5.155 1.038 7.035 2.92 1.879 1.883 2.917 4.383 2.915 7.045-.003 5.486-4.466 9.947-9.951 9.947z" />
+    </svg>
+  </a>
+  <button class="to-top" id="to-top" type="button" aria-label="العودة إلى أعلى الصفحة"
+    data-i18n-attr="aria-label:toTop">↑</button>
+
+  <script src="js/LTR.js?v=6" defer></script>
+  <script src="js/script.js?v=9" defer></script>
 </body>
+
 </html>

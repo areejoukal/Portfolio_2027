@@ -10,31 +10,52 @@ database — with Laravel and React.
 
 ## Features
 
-- Arabic (default) and English with RTL/LTR layouts
-- Light and dark themes
-- Three selected projects with live demos and source code
-- Accessible forms, keyboard support and reduced-motion support
-- Self-hosted fonts, responsive images and a strict Content Security Policy
-- Olive and gold identity, name-and-title header (no logo), skills and freelance-platform sections
+- **Bilingual Arabic / English** with full RTL/LTR layout flipping
+  (Arabic is the default; the visitor's choice is remembered)
+- **Light and dark themes**, remembered across visits
+- **Fully responsive** design for mobile, tablet, and desktop,
+  including a slide-in mobile menu
+- **SEO-ready**: meta tags, Open Graph / Twitter cards, JSON-LD structured
+  data (Person, WebSite, ProfessionalService), `robots.txt`, `sitemap.xml`
+- **Sections**: hero, about, skills (frontend / backend / database / tools
+  plus soft skills), selected projects with filtering, services, freelance
+  platforms (Mostaql / Khamsat), work process, FAQ, and contact
+- **Contact form** with project-type, budget, and timeline fields,
+  plus direct email and WhatsApp links
+- **Downloadable CV** (PDF)
+- Accessible markup: semantic HTML, ARIA labels, keyboard-friendly
+  navigation, reduced-motion support
 
 ## Tech Stack
 
-Plain HTML, CSS and JavaScript with no build step.
+Plain, dependency-free front-end — no build step:
+
+- HTML5
+- CSS3 (custom properties, flat colors, curved section dividers)
+- Vanilla JavaScript (theme/language switching, i18n dictionary,
+  project filtering, scroll animations, form handling)
+- Google Fonts: Tajawal + IBM Plex Sans Arabic
 
 ## Project Structure
 
 ```
-index.html        Page content (Arabic source text)
-css/styles.css    Design tokens and styles
-js/theme.js       Theme and direction before first paint
-js/en.js          English copy
-js/main.js        Language, theme, menu and contact form
-brand/            Favicon and identity notes (no logo: name + job title)
-images/           Project covers, portrait and social image
-files/            CV (PDF)
+Portfolio_2027/
+├── index.html                  # Single-page site (Arabic default content)
+├── css/
+│   └── styles.css              # All styles, light/dark themes, responsive rules
+├── js/
+│   ├── LTR.js                  # Arabic/English translation dictionary
+│   └── script.js               # Interactions: theme, language, menu, filters, form
+├── images/
+│   ├── favicon.svg             # Favicon
+│   ├── profile1.webp           # Portrait photo
+│   └── صورة عرض *.webp         # Project cover images (لُقمة / NEXT / محور)
+├── files/
+│   └── Areej-Oukal-CV.pdf      # Downloadable CV
+├── robots.txt
+├── sitemap.xml
+└── google0da21a8d94236371.html # Google Search Console verification
 ```
-
-Fonts (IBM Plex Sans Arabic + IBM Plex Mono) load from Google Fonts.
 
 ## Run Locally
 
@@ -51,7 +72,10 @@ python3 -m http.server 8000
 Deployed with **GitHub Pages** from the `main` branch of this repository:
 https://areejoukal.github.io/Portfolio_2027/
 
-The repository has a `CNAME` file for `areej.is-a.dev`.
+The custom domain `areej.is-a.dev` intentionally stays on the older
+repository for now, so this repo deliberately has **no `CNAME` file**.
+Canonical/OG URLs already point to `https://areej.is-a.dev/` so the domain
+can be moved here later without content changes.
 
 ## Contact
 
