@@ -5399,15 +5399,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .footer a.footer__brand:hover,.footer a.footer__brand:hover strong{color:#fff}
 
 /* Brand transformation: audience paths, case studies, form hint */
-.hero__paths{margin-top:1rem;font-size:.95rem}
-.hero__paths a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .project__case{margin:.9rem 0;display:grid;gap:.55rem}
 .project__case div{display:grid;grid-template-columns:4.6rem 1fr;gap:.6rem;align-items:start}
 .project__case dt{font-family:'IBM Plex Mono',monospace;font-size:.78rem;font-weight:600;color:var(--accent,#6e1f3a);padding-top:.15rem}
 [data-theme="dark"] .project__case dt{color:#ec93aa}
 .project__case dd{margin:0;font-size:.92rem;line-height:1.65}
 .form__hint{font-size:.9rem;line-height:1.7;margin:0 0 .8rem;opacity:.85}
-@media (prefers-reduced-motion:reduce){.hero__paths a{transition:none}}
 
 /* ---------- Portrait card theme fix v25 (2026-12-25) ----------
    Card follows the theme: light card + ink/burgundy text in light mode,
