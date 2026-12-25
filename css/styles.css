@@ -5482,3 +5482,17 @@ html[dir="rtl"] .info-card__num,
 html[dir="rtl"] .project__case dt {
   letter-spacing: 0;
 }
+
+/* ---------- Process card top line v36 (2026-12-25) ----------
+   Draw the accent as the card's own top border so both ends follow
+   the card's 18px corner curve exactly instead of running straight
+   past the rounded corners. Padding compensates for the thicker
+   border so card height and content position do not move. */
+.process__step {
+  overflow: hidden;
+  border-top: 4px solid var(--gold);
+  padding-top: calc(var(--space-5) - 3px);
+}
+.process__step::before {
+  display: none;
+}
