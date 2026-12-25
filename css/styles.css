@@ -1,16 +1,7 @@
 /* ============================================================
    Portfolio — Final Edition (with i18n support)
    ============================================================ */
-/* خطوط احتياطية قريبة الأبعاد لتقليل قفزة الخط عند التحميل (CLS) */
-@font-face {
-  font-family: 'Tajawal Fallback';
-  src: local('Tahoma'), local('Arial');
-  size-adjust: 102%;
-  ascent-override: 95%;
-  descent-override: 28%;
-  line-gap-override: 0%
-}
-
+/* خط احتياطي قريب الابعاد لتقليل قفزة الخط عند التحميل */
 @font-face {
   font-family: 'IBM Plex Sans Arabic Fallback';
   src: local('Tahoma'), local('Arial');
@@ -54,8 +45,9 @@
   --shadow-md: 0 10px 28px rgba(18, 18, 20, .10);
   --shadow-lg: 0 24px 56px rgba(18, 18, 20, .14);
 
-  --font-body: 'Tajawal', 'Tajawal Fallback', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
-  --font-head: 'IBM Plex Sans Arabic', 'IBM Plex Sans Arabic Fallback', 'Tajawal', 'Tajawal Fallback', system-ui, Tahoma, sans-serif;
+  --font-body: 'IBM Plex Sans Arabic', 'IBM Plex Sans Arabic Fallback', Tahoma, Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'IBM Plex Sans Arabic', 'IBM Plex Sans Arabic Fallback', Tahoma, Arial, monospace;
+  --font-head: 'IBM Plex Sans Arabic', 'IBM Plex Sans Arabic Fallback', Tahoma, Arial, sans-serif;
   --container: 1200px;
   --radius-sm: 10px;
   --radius: 18px;
@@ -1474,7 +1466,7 @@ html[dir="rtl"] .portrait-card__edu-label {
 .faq-item summary::after {
   content: '+';
   font-size: 24px;
-  font-weight: 300;
+  font-weight: 400;
   color: var(--accent);
   flex-shrink: 0;
   line-height: 1
@@ -2796,7 +2788,7 @@ html.no-anim .stagger>* {
 .project__code-item-text small {
   font-size: 10px;
   color: var(--slate);
-  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-family: var(--font-mono);
   line-height: 1.2;
   white-space: nowrap;
   overflow: hidden;
@@ -3075,7 +3067,7 @@ html.no-anim .stagger>* {
 }
 
 html[dir="ltr"] body {
-  font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans Arabic Fallback', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+  font-family: var(--font-head);
 }
 
 html[dir="ltr"] .hero__lead,
@@ -3971,7 +3963,7 @@ body.menu-open {
     background: #93294b;
     border-color: #93294b;
     color: #f5f5f4;
-    font-weight: 800
+    font-weight: 700
   }
 }
 
@@ -4039,8 +4031,7 @@ body.menu-open {
 .project__tech li,
 .process__step-num,
 .nav__link::before {
-  font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', ui-monospace, monospace
-}
+  font-family: var(--font-mono)}
 
 .eyebrow {
   letter-spacing: .02em
@@ -4293,8 +4284,7 @@ body.menu-open {
 .process__step-num,
 .service__num {
   color: var(--accent);
-  font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', ui-monospace, monospace
-}
+  font-family: var(--font-mono)}
 
 .highlight__icon,
 .skill-card__icon,
@@ -4434,7 +4424,7 @@ body.menu-open {
 
 .service__cta {
   color: var(--accent);
-  font-weight: 800
+  font-weight: 700
 }
 
 .service:nth-child(odd) .service__cta {
@@ -4733,7 +4723,7 @@ svg { flex-shrink: 0; }
 .nav__link:not(.active):hover { background: var(--sand); color: var(--ink); }
 .topbar__actions { gap: var(--space-2); }
 .theme-toggle, .lang-toggle, .burger { width: 44px; height: 44px; border-radius: 12px; box-shadow: none; }
-.lang-toggle { width: auto; min-width: 48px; padding-inline: 12px; font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace; font-size: 13px; letter-spacing: .04em; }
+.lang-toggle { width: auto; min-width: 48px; padding-inline: 12px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .04em; }
 .theme-toggle:hover, .lang-toggle:hover, .burger:hover { transform: none; box-shadow: var(--shadow-xs); }
 
 /* Buttons and links: one primary action, predictable states */
@@ -4776,7 +4766,7 @@ html[dir="ltr"] .btn:hover svg { transform: translateX(3px); }
   border: 0;
   background: none;
   color: var(--accent);
-  font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
+  font-family: var(--font-mono);
   font-size: 12.5px;
   font-weight: 600;
   line-height: 1.5;
@@ -4881,7 +4871,7 @@ html[dir="ltr"] .hero__promises li::before { left: 0; right: auto; }
 }
 .portrait-card__edu-label {
   margin-bottom: var(--space-2);
-  font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
+  font-family: var(--font-mono);
   font-size: 11.5px;
   letter-spacing: .08em;
 }
@@ -4916,7 +4906,7 @@ html[dir="ltr"] .hero__promises li::before { left: 0; right: auto; }
 .highlight h3, .skill-card h3, .why-card h3 { font-size: 19px; line-height: 1.5; margin-bottom: var(--space-2); }
 .highlight p, .skill-card p, .why-card p, .platform-card p { font-size: 15px; line-height: 1.85; }
 .highlight__num, .why-card__num, .process__step-num, .service__num, .info-card__num {
-  font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
+  font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 600;
   letter-spacing: .06em;
@@ -4928,7 +4918,7 @@ html[dir="ltr"] .hero__promises li::before { left: 0; right: auto; }
   align-items: center;
   padding: 5px 12px;
   border-radius: 999px;
-  font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
+  font-family: var(--font-mono);
   font-size: 12.5px;
   font-weight: 500;
   line-height: 1.45;
@@ -4967,7 +4957,7 @@ html[dir="ltr"] .hero__promises li::before { left: 0; right: auto; }
   font-size: 12.5px;
   line-height: 1.5;
 }
-.project__year { padding-top: 5px; font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; }
+.project__year { padding-top: 5px; font-family: var(--font-mono); font-size: 12.5px; }
 .project__title { font-size: 20px; line-height: 1.5; margin-bottom: var(--space-3); }
 .project__desc { font-size: 15px; line-height: 1.85; }
 .project__tech { margin-top: var(--space-5); }
@@ -5262,9 +5252,9 @@ html.js-ready .whatsapp-float.show {
 .brand__logo { display: none !important; }
 .brand { gap: 0; padding-inline: var(--space-2); }
 .brand__text { display: flex; flex-direction: column; gap: 2px; }
-.brand__text strong { font-size: 19px; font-weight: 800; letter-spacing: -.01em; line-height: 1.2; }
+.brand__text strong { font-size: 19px; font-weight: 700; letter-spacing: -.01em; line-height: 1.2; }
 .brand__text small {
-  font-family: "IBM Plex Mono", monospace;
+  font-family: var(--font-mono);
   font-size: 10.5px; font-weight: 600;
   letter-spacing: .18em; text-transform: uppercase;
   color: var(--accent); line-height: 1.3;
@@ -5273,10 +5263,10 @@ html[dir="rtl"] .brand__text small { letter-spacing: .06em; }
 .nav .brand__text strong { color: #f5f5f4; }
 .nav .brand__text small { color: #6e1f3a; }
 .footer__brand { gap: 0; }
-.footer__brand strong { font-size: 22px; font-weight: 800; line-height: 1.25; }
+.footer__brand strong { font-size: 22px; font-weight: 700; line-height: 1.25; }
 .footer__brand small {
   display: block; margin-top: 4px;
-  font-family: "IBM Plex Mono", monospace;
+  font-family: var(--font-mono);
   font-size: 11px; font-weight: 600;
   letter-spacing: .18em; text-transform: uppercase; color: #6e1f3a;
 }
@@ -5363,7 +5353,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 /* Brand transformation: audience paths, case studies, form hint */
 .project__case{margin:.9rem 0;display:grid;gap:.55rem}
 .project__case div{display:grid;grid-template-columns:4.6rem 1fr;gap:.6rem;align-items:start}
-.project__case dt{font-family:'IBM Plex Mono',monospace;font-size:.78rem;font-weight:600;color:var(--accent,#6e1f3a);padding-top:.15rem}
+.project__case dt{font-family: var(--font-mono);font-size:.78rem;font-weight:600;color:var(--accent,#6e1f3a);padding-top:.15rem}
 [data-theme="dark"] .project__case dt{color:#ec93aa}
 .project__case dd{margin:0;font-size:.92rem;line-height:1.65}
 .form__hint{font-size:.9rem;line-height:1.7;margin:0 0 .8rem;opacity:.85}
@@ -5390,9 +5380,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 
 /* Project categories + typographic portfolio card (preview, unpublished) */
 .filters{flex-wrap:wrap;justify-content:center}
-.project__thumb--type{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;background:#121214;color:#fff;text-align:center;padding:1.5rem;position:relative;text-decoration:none}.project__type-name{font-size:clamp(2rem,4vw,2.8rem);font-weight:800;line-height:1.15;color:#fff}
-.project__type-role{font-family:'IBM Plex Mono',monospace;letter-spacing:.18em;font-size:.78rem;color:#ec93aa}
-.project__type-url{font-family:'IBM Plex Mono',monospace;font-size:.9rem;color:#f5f5f4;border:1px solid rgba(236,147,170,.55);border-radius:999px;padding:.35rem .9rem}
+.project__thumb--type{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;background:#121214;color:#fff;text-align:center;padding:1.5rem;position:relative;text-decoration:none}.project__type-name{font-size:clamp(2rem,4vw,2.8rem);font-weight:700;line-height:1.15;color:#fff}
+.project__type-role{font-family: var(--font-mono);letter-spacing:.18em;font-size:.78rem;color:#ec93aa}
+.project__type-url{font-family: var(--font-mono);font-size:.9rem;color:#f5f5f4;border:1px solid rgba(236,147,170,.55);border-radius:999px;padding:.35rem .9rem}
 @media (max-width:640px){.filters{border-radius:24px}.filter{flex:1 1 30%}}
 
 /* Waves: fill only, next-section color, no separate line */
@@ -5462,4 +5452,33 @@ body.menu-open { overscroll-behavior: none; }
     text-align: center;
     overflow-wrap: break-word;
   }
+}
+
+
+/* ---------- Fixed technical font system v35 (2026-12-25) ----------
+   One family for Arabic and English text plus IBM Plex Mono for
+   technical labels, numbers and tags. Only loaded weights are used. */
+html {
+  font-synthesis: none;
+  font-synthesis-weight: none;
+  font-synthesis-style: none;
+}
+body, button, input, textarea, select {
+  font-family: var(--font-body);
+}
+/* Arabic script must never receive Latin tracking: it changes joining
+   and width differently across Android and iOS text engines. */
+html[dir="rtl"] .eyebrow,
+html[dir="rtl"] .eyebrow--plain,
+html[dir="rtl"] .brand__text small,
+html[dir="rtl"] .footer__brand small,
+html[dir="rtl"] .topbar .brand__text small,
+html[dir="rtl"] .portrait-card__edu-label,
+html[dir="rtl"] .highlight__num,
+html[dir="rtl"] .why-card__num,
+html[dir="rtl"] .process__step-num,
+html[dir="rtl"] .service__num,
+html[dir="rtl"] .info-card__num,
+html[dir="rtl"] .project__case dt {
+  letter-spacing: 0;
 }
