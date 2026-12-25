@@ -191,7 +191,7 @@
       const f = btn.dataset.filter;
       filters.forEach((b) => { b.classList.toggle('active', b === btn); b.setAttribute('aria-pressed', String(b === btn)); });
       cards.forEach((card) => {
-        const show = f === 'all' || card.dataset.category === f;
+        const show = f === 'all' || (card.dataset.category || '').split(/\s+/).includes(f);
         card.classList.toggle('hidden', !show);
         if (show && !reduceMotion && card.animate) {
           card.animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'translateY(0)' }],

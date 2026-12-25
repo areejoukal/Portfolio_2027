@@ -49,7 +49,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=25" />
+  <link rel="stylesheet" href="css/styles.css?v=26" />
 
   <script>
     (function () {
@@ -529,14 +529,17 @@
           <div>
             <span class="eyebrow eyebrow--plain" data-i18n="dev.eyebrow">04 — أعمالي</span>
             <h2 class="section__title" data-i18n-html="dev.title">مشاريع ويب <em>بنيتها من الصفر</em></h2>
-            <p class="section__sub" data-i18n="dev.sub">ثلاثة مشاريع حقيقية يمكنك زيارتها الآن: موقع مطعم عربي، ومنصة تقييم تكيفي، وتطبيق إدارة مهام Full Stack بلوحة تحكم.</p>
+            <p class="section__sub" data-i18n="dev.sub">أربعة مشاريع حقيقية يمكنك زيارتها الآن: موقع مطعم عربي، ومنصة تقييم تكيفي، وتطبيق إدارة مهام Full Stack بلوحة تحكم، وموقعي الشخصي هذا.</p>
           </div>
           <div class="filters" role="group" aria-label="فلترة مشاريع تطوير الويب حسب النوع"
             data-i18n-attr="aria-label:dev.filterAria">
             <button type="button" class="filter active" data-filter="all" aria-pressed="true"
-              data-i18n="filters.all">كل المشاريع</button>
-            <button type="button" class="filter" data-filter="frontend" aria-pressed="false">Frontend</button>
+              data-i18n="filters.all">الكل</button>
             <button type="button" class="filter" data-filter="fullstack" aria-pressed="false">Full Stack</button>
+            <button type="button" class="filter" data-filter="frontend" aria-pressed="false">Frontend</button>
+            <button type="button" class="filter" data-filter="backend" aria-pressed="false">Backend</button>
+            <button type="button" class="filter" data-filter="landing" aria-pressed="false"
+              data-i18n="filters.landing">صفحة الهبوط</button>
           </div>
         </header>
 
@@ -634,7 +637,7 @@
           </article>
 
           <!-- ===== محور — Task Manager ===== -->
-          <article class="project project--dev" data-category="fullstack">
+          <article class="project project--dev" data-category="fullstack backend">
             <a class="project__thumb project__thumb--preview project__thumb--link" href="https://taskmanager200.netlify.app/#/dashboard" target="_blank" rel="noopener noreferrer" aria-label="تجربة تطبيق محور، تطبيق إدارة مهام Full Stack من أعمال أريج عوكل (يفتح في نافذة جديدة)">
               <span class="project__num">03</span>
 
@@ -719,6 +722,37 @@
           </article>
 
 
+
+
+          <!-- ===== موقعي الشخصي — صفحة هبوط تعريفية ===== -->
+          <article class="project project--dev" data-category="landing">
+            <a class="project__thumb project__thumb--type project__thumb--link" href="https://areej.is-a.dev/" target="_blank" rel="noopener noreferrer" aria-label="زيارة موقع أريج عوكل الشخصي (يفتح في نافذة جديدة)">
+              <span class="project__num">04</span>
+              <span class="project__type-name" data-i18n="dev.portfolio.thumbName">أريج عوكل</span>
+              <span class="project__type-role">FULL STACK DEVELOPER</span>
+              <span class="project__type-url" dir="ltr">areej.is-a.dev</span>
+            </a>
+            <div class="project__body">
+              <div class="project__meta">
+                <span class="project__cat" data-i18n="dev.portfolio.cat">صفحة هبوط — موقع تعريفي</span>
+                <span class="project__year">2026</span>
+              </div>
+              <h3 class="project__title"><a href="https://areej.is-a.dev/" target="_blank" rel="noopener noreferrer" data-i18n="dev.portfolio.title">موقعي الشخصي — علامتي الرقمية</a></h3>
+              <p class="project__desc" data-i18n="dev.portfolio.desc">موقع تعريفي عربي/إنجليزي بوضع فاتح وداكن، يقدّم أعمالي وخدماتي ومسارات تواصل واضحة للعميل والموظِّف، بهوية عنابية خاصة وSEO منظم.</p>
+              <dl class="project__case"><div><dt data-i18n="case.label.problem">المشكلة</dt><dd data-i18n="case.portfolio.problem">الزائر يحتاج يفهم قيمتي ويصل لعمل حقيقي أو تواصل خلال ثوانٍ، لا أن يقرأ قائمة مهارات.</dd></div><div><dt data-i18n="case.label.decision">قراري</dt><dd data-i18n="case.portfolio.decision">صفحة واحدة بهوية ثابتة: قيمة واضحة، أعمال كدراسات حالة، ومسارات عميل وموظِّف ومطوّر.</dd></div><div><dt data-i18n="case.label.value">القيمة</dt><dd data-i18n="case.portfolio.value">حضور مهني موثوق يحوّل الزائر لفرصة تواصل حقيقية.</dd></div></dl>
+              <ul class="project__tech" role="list" lang="en" dir="ltr">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>SEO</li>
+              </ul>
+              <div class="project__actions">
+                <a href="https://areej.is-a.dev/" target="_blank" rel="noopener noreferrer" class="project__action project__action--demo">
+                  <span data-i18n="project.visit">زيارة الموقع الحي</span>
+                </a>
+                <a href="https://github.com/areejoukal/Portfolio_2027" target="_blank" rel="noopener noreferrer" class="project__action project__action--github" data-i18n-attr="aria-label:project.githubAria">
+                  <span data-i18n="project.code">عرض الكود</span>
+                </a>
+              </div>
+            </div>
+          </article>
 
         </div>
 
@@ -1224,8 +1258,8 @@
   <button class="to-top" id="to-top" type="button" aria-label="العودة إلى أعلى الصفحة"
     data-i18n-attr="aria-label:toTop">↑</button>
 
-  <script src="js/LTR.js?v=7" defer></script>
-  <script src="js/script.js?v=9" defer></script>
+  <script src="js/LTR.js?v=8" defer></script>
+  <script src="js/script.js?v=10" defer></script>
 </body>
 
 </html>
